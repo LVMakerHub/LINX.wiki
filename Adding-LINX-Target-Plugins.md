@@ -10,36 +10,48 @@ The target board needs to have the LabVIEW runtime installed, generally in a chr
 [TODO picture]
 As shown above, board support can be added by putting a folder in the newly created LINXPlugins folder. The suggestion is to use a name the same or similar to the mDNS or Avahi name. 
 
-The only file currently expected in that folder location is LINXTarget.ini. The folder can contain other documentation or library files if desired. File contents for the BeagleBone Black (BBB) are shown below with example content.
+The only file currently expected in that folder location is LINXTarget.ini. The folder can contain other documentation or library files if desired. File contents for the Sample Target are shown below with example content.
 
-## Sample Contents of BBB\LINXTarget.ini
+## Sample Contents of SampleTarget\LINXTarget.ini
+```
+[LINX]
+# name shown in wizards and menus `
+NiceName= "Sample Target" `
 
-`[LINX]`
-`# name shown in wizards and menus `
-`NiceName= "BeagleBone BlackNICE" `
+# name stored in project and used by VI Server  `
+UniqueDeviceName= "Sample Target" `
 
-`# name stored in project and used by VI Server  `
-`UniqueDeviceName= ""BeagleBone BlackUNIQUE" `
+# icon name .. name to icon stored in icons dir `
+IconName= "SampleTarget.png" `
 
-`# icon name .. name to icon stored in icons dir `
-`IconName= "BBB.png" `
+# mdns class name `
+mDNSClassName= "SampleTarget" `
 
-`# mdns class name `
-`mDNSClassName= "BBB" `
+# description of the device used by context help `
+Description= "Custom BeagleBone Black description for context help." `
 
-`# description of the device used by context help `
-`Description= "Custom BeagleBone Black description for context help." `
-
-`# conditional compile directives for this target `
-`LINX_DEVICE_FAMILY= "6" `
-`LINX_DEVICE_ID= "1"`
-
+# conditional compile directives for this target `
+LINX_DEVICE_FAMILY= "6" `
+LINX_DEVICE_ID= "1"`
+```
 The plugin should also provide a 16x16 png that is used by the project and creation wizard. These are currently stored in a common location used by all providers. 
 
 …\resource\Framework\Providers\Icons 
 
-For future versions of LabVIEW, this can be extended to look next to the ini file first, but LV 2020 requires the above location for all png files. If a larger png file is provided, it will be scaled to 16x16. BBB.png shown below.
-[TODO icon here]
+For future versions of LabVIEW, this can be extended to look next to the ini file first, but LV 2020 requires the above location for all png files. If a larger png file is provided, it will be scaled to 16x16.
 
 ## Avahi Details
-[TODO Contents from /etc/avahi/services/lvrt.service]
+```
+pi@raspberrypi:~ $ cat /etc/avahi/services/sample-target.service
+<?xml version="1.0" standalone='no'?>
+<!DOCTYPE service-group SYSTEM "avahi-service.dtd">
+<service-group>
+  <name replace-wildcards="yes">%h</name>
+  <service>
+    <type>_ni._tcp</type>
+    <port>3580</port>
+    <txt-record>ProdName=SampleTarget</txt-record>
+    <txt-record>DevClass=LINX</txt-record>
+  </service>
+</service-group>
+```
