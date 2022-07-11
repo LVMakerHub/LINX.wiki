@@ -13,11 +13,11 @@ First you need to download an appropriate image for your target board, using one
 ## Install to target
 Follow the usual instructions for installing an image to your target board.
 
-Raspberry Pi Instructions
+[Raspberry Pi Instructions](https://www.raspberrypi.com/documentation/computers/getting-started.html)
 
 Note: Raspberry Pi recently changed their install process such that you have to create a user during installation or at first boot.  This is not specific to the LabVIEW image, just something to be aware of.
 
-BeagleBone Black Instructions
+[BeagleBone Black Instructions](https://beagleboard.org/getting-started)
 
 ## Boot the target
 Power up your target board and connect it to your network.  Then add the target to a LabVIEW project and start using it!
