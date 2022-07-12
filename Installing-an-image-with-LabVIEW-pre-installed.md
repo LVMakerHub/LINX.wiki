@@ -12,7 +12,7 @@ First you need to download an appropriate image for your target board, using one
 
 |Device   |OS Type  |OS Version |LabVIEW Version |Download Link
 |---------|---------|-----------|----------------|-------------
-|Raspberry Pi |Raspbian BullsEye |2022-04-04 | 2021 (21.0) | [Link](http://feeds.labviewmakerhub.com/images/lvrt21-schroot-2022-04-04-raspios-bullseye-armhf-lite.img.zip) 
+|Raspberry Pi |Raspbian Lite (bullseye) |2022-04-04 | 2021 (21.0) | [Link](http://feeds.labviewmakerhub.com/images/lvrt21-schroot-2022-04-04-raspios-bullseye-armhf-lite.img.zip) 
 
 ## Install to target
 Follow the usual instructions for installing an image to your target board.
