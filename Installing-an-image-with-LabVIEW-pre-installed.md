@@ -1,5 +1,5 @@
 ## Introduction
-Most embedded Linux boards (Raspberry Pi, BeagleBone Black) are setup by downloading an OS image, installing it to an SD card, put the SD card in the target board and apply power.  To install LabVIEW support to a target board, you then have to use the Target Configuration tool in LabVIEW.  The Target Configuration dialog requires that you 1) have the target board networked in a way that it is accessible to the host computer and 2) the target board has access to the internet.
+Most embedded Linux boards (Raspberry Pi, BeagleBone Black) are setup by downloading an OS image, installing it to an SD card, putting the SD card in the target board and applying power.  To install LabVIEW support to a target board, you then have to use the Target Configuration tool in LabVIEW.  The Target Configuration dialog requires that you 1) have the target board networked in a way that it is accessible to the host computer and 2) the target board has access to the internet.
 
 This process can be difficult depending on the availability of way to connect the target to the internet and sometimes there can be failures in the installation process which can be difficult to diagnose.
 
