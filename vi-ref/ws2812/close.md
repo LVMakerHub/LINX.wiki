@@ -1,0 +1,51 @@
+
+
+#   WS2812 Close 
+
+ 
+Close the WS2812 controller.  This function will free memory on the device used to store the RGB data.
+
+![close.png](close.png)
+
+## Inputs
+
+**LINX Resource** 
+ 
+Contains LINX connection resources. 
+ 
+ 
+
+**Error In** 
+ 
+Describes error conditions that occur before this node runs. This input provides standard error in functionality. 
+ 
+ 
+
+
+## Outputs
+
+**LINX Resource** 
+ 
+Contains LINX connection resources. 
+ 
+ 
+
+**Error Out** 
+ 
+Contains error information. This output provides standard error out functionality.  
+ 
+ 
+
+
+##  Related Links 
+
+[open](open.md) 
+ 
+[refresh](refresh.md) 
+ 
+[write-n-leds](write-n-leds.md) 
+ 
+[write-one-led](write-one-led.md) 
+ 
+[VI Reference](../start.md) 
+

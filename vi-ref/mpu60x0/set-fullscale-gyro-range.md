@@ -1,0 +1,73 @@
+
+
+#   MPU60X0 Set Fullscale Gyro Range 
+
+ 
+
+
+![set-fullscale-gyro-range.png](set-fullscale-gyro-range.png)
+
+## Inputs
+
+**I2C Channel** 
+ 
+ 
+ 
+ 
+
+**LINX Resource** 
+ 
+ 
+ 
+ 
+
+**Device Address** 
+ 
+ 
+ 
+ 
+
+**Gyro Full Scale Range** 
+ 
+ 
+ 
+ 
+
+**Error In** 
+ 
+ 
+ 
+ 
+
+
+## Outputs
+
+**LINX Resource** 
+ 
+ 
+ 
+ 
+
+**Error Out** 
+ 
+ 
+ 
+ 
+
+
+##  Related Links 
+
+[close](close.md) 
+ 
+[open](open.md) 
+ 
+[read](read.md) 
+ 
+[set-clock-source](set-clock-source.md) 
+ 
+[set-fullscale-accel-range](set-fullscale-accel-range.md) 
+ 
+[set-sleep-enabled](set-sleep-enabled.md) 
+ 
+[VI Reference](../start.md) 
+

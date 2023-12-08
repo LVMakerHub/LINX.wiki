@@ -1,0 +1,69 @@
+
+
+#   SSD1306 Digilent Basic IO Shield - OLED Config 
+
+ 
+
+
+![digilent-basic-io-shield---oled-config.png](digilent-basic-io-shield---oled-config.png)
+
+## Inputs
+
+**LINX Resource** 
+ 
+ 
+ 
+ 
+
+**Error In** 
+ 
+ 
+ 
+ 
+
+
+## Outputs
+
+**LINX Resource** 
+ 
+ 
+ 
+ 
+
+**Error Out** 
+ 
+ 
+ 
+ 
+
+
+##  Related Links 
+
+[2d-bool-array-to-image-data-helper](2d-bool-array-to-image-data-helper.md) 
+ 
+[channels-fgv](channels-fgv.md) 
+ 
+[digilent-basic-io-shield---oled-draw-bool-array](digilent-basic-io-shield---oled-draw-bool-array.md) 
+ 
+[enable-charge-pump](enable-charge-pump.md) 
+ 
+[open](open.md) 
+ 
+[png-to-bool-array](png-to-bool-array.md) 
+ 
+[set-column-address-range](set-column-address-range.md) 
+ 
+[set-com-hw-config](set-com-hw-config.md) 
+ 
+[set-com-output-scan-direction](set-com-output-scan-direction.md) 
+ 
+[set-display-on-off](set-display-on-off.md) 
+ 
+[set-page](set-page.md) 
+ 
+[set-segment-remap](set-segment-remap.md) 
+ 
+[write-data](write-data.md) 
+ 
+[VI Reference](../start.md) 
+
