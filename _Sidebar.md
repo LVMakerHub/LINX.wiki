@@ -4,6 +4,6 @@
 
 [[FAQ|linx_faq]]
 
-[[VI Reference|start]]
+[VI Reference](vi-ref/start.md)
 
-[[Firmware Reference|firmware-ref/start]]
+[Firmware Reference](firmware-ref/start.md)
