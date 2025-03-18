@@ -16,7 +16,7 @@ First you need to download an appropriate image for your target board, using one
 |Raspberry Pi |Raspbian Lite (bullseye) |2022-04-04 | 2022 (22.3) | [Link](https://www.labviewmakerhub.com/images/lvrt22-schroot-2022-04-04-raspios-bullseye-armhf-lite.img.zip)
 |BeagleBone Black | Debian 10.3 IoT |2020-04-06 | 2022 (22.3) | [Link](https://www.labviewmakerhub.com/images/lvrt22-schroot-bone-debian-10.3-iot-armhf-2020-04-06-4gb.img.zip)
 |Raspberry Pi |Raspbian Lite (bullseye) |2022-09-22 | 2023 (23.1) | [Link](https://www.labviewmakerhub.com/images/lvrt23-schroot-2022-09-22-raspios-bullseye-armhf-lite.img.zip)
-|Raspberry Pi |Raspbian Lite (bookworm) |2024-03-15 | 2024 (24.1) | [Link](http://www.labviewmakerhub.com/images/lvrt24-schroot-2024-03-15-raspios-bookworm-armhf-lite.img.zip)
+|Raspberry Pi |Raspbian Lite (bookworm) |2024-03-15 | 2024 (24.1) | [Link](https://www.labviewmakerhub.com/images/lvrt24-schroot-2024-03-15-raspios-bookworm-armhf-lite.img.zip)
 
 
 ## Install to target
