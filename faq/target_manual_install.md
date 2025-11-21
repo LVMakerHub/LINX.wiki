@@ -38,11 +38,14 @@ The Target Configuration Wizard performs a number of checks before installation.
 ## Installation Steps
 1. Add the MakerHub software repository address to the target:
  
-     `sudo sh -c 'echo "deb http://feeds.labviewmakerhub.com/debian/ binary/" >> /etc/apt/sources.list'`
+     `sudo sh -c 'echo "deb [trusted=yes] http://feeds.labviewmakerhub.com/debian/ binary/" > /etc/apt/sources.list.d/makerhub.list'`
 2. Get the list of available software from the MakerHub repository:
 
      `sudo apt-get update`
 3. Install the LabVIEW target support:
 
-     `sudo apt-get install -y --force-yes lvrt-schroot`
+     `sudo apt-get install -y --force-yes lvrt25-schroot`
+
+* Note that the package name changes with every LabVIEW release. For instance, if you wanted a LV 24.1 compatible install you should use 'lvrt24-schroot' for the package name.
+
 4. You should be ready to go!
