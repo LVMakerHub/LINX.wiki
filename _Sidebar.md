@@ -1,9 +1,9 @@
-[[Home|Main]]
+[Main](Home)
 
-[[Getting Started|getting-started]]
+[Getting Started](getting-started)
 
-[[FAQ|linx_faq]]
+[FAQ](linx_faq)
 
-[VI Reference](../wiki/vi_start)
+[VI Reference](vi_start)
 
-[Firmware Reference](../wiki/firmware_start)
+[Firmware Reference](firmware_start)

@@ -1,212 +1,211 @@
 #  LINX VI Reference 
-The LINX VIs provide a hardware agnostic LabVIEW API for common peripherals and device functions.  See [learn:libraries:linx:misc:linx-internals](learn:libraries:linx:misc:linx-internals) for an overview of the LINX architecture.
+The LINX VIs provide a hardware agnostic LabVIEW API for common peripherals and device functions.  See [LINX Internals](linx-internals) for an overview of the LINX architecture.
 
 ## Functions
 
-  * [open-serial](open-serial.md)
-  * [open-tcp](open-tcp.md)
-  * [open-local](open-local.md)
-  * [close](close.md)
+  * [open-serial](open-serial)
+  * [open-tcp](open-tcp)
+  * [open-local](open-local)
+  * [close](close)
 
  
 ## Peripherals
 
 **Analog**
-  * [analog-read-1-chan](analog-read-1-chan.md)
-  * [analog-read-n-chans](analog-read-n-chans.md)
-  * [analog-set-reference-voltage](analog-set-reference-voltage.md)
-  * [analog-write-1-chan](analog-write-1-chan.md)
-  * [analog-write-n-chans](analog-write-n-chans.md)
+  * [analog-read-1-chan](analog-read-1-chan)
+  * [analog-read-n-chans](analog-read-n-chans)
+  * [analog-set-reference-voltage](analog-set-reference-voltage)
+  * [analog-write-1-chan](analog-write-1-chan)
+  * [analog-write-n-chans](analog-write-n-chans)
 
 **Digital**
-  * [digital-read-1-chan](digital-read-1-chan.md)
-  * [digital-read-n-chans](digital-read-n-chans.md)
-  * [digital-read-pulse-width](digital-read-pulse-width.md)
-  * [digital-write-1-chan](digital-write-1-chan.md)
-  * [digital-write-n-chans](digital-write-n-chans.md)
-  * [digital-write-square-wave](digital-write-square-wave.md)
-  * [digital-close](digital-close.md)
+  * [digital-read-1-chan](digital-read-1-chan)
+  * [digital-read-n-chans](digital-read-n-chans)
+  * [digital-read-pulse-width](digital-read-pulse-width)
+  * [digital-write-1-chan](digital-write-1-chan)
+  * [digital-write-n-chans](digital-write-n-chans)
+  * [digital-write-square-wave](digital-write-square-wave)
+  * [digital-close](digital-close)
 
 **PWM**
-  * [pwm-set-duty-cycle-1-chan](pwm-set-duty-cycle-1-chan.md)
-  * [pwm-set-duty-cycle-n-chans](pwm-set-duty-cycle-n-chans.md)
+  * [pwm-set-duty-cycle-1-chan](pwm-set-duty-cycle-1-chan)
+  * [pwm-set-duty-cycle-n-chans](pwm-set-duty-cycle-n-chans)
 
 **I2C**
-  * [i2c-open](i2c-open.md)
-  * [i2c-read](i2c-read.md)
-  * [i2c-write](i2c-write.md)
-  * [i2c-close](i2c-close.md)
+  * [i2c-open](i2c-open)
+  * [i2c-read](i2c-read)
+  * [i2c-write](i2c-write)
+  * [i2c-close](i2c-close)
 
 **SPI**
-  * [spi-open](spi-open.md)
-  * [spi-configure](spi-configure.md)
-  * [spi-write-read-1-frame](spi-write-read-1-frame.md)
-  * [spi-write-read-n-frames](spi-write-read-n-frames.md)
+  * [spi-open](spi-open)
+  * [spi-configure](spi-configure)
+  * [spi-write-read-1-frame](spi-write-read-1-frame)
+  * [spi-write-read-n-frames](spi-write-read-n-frames)
 
 **UART**
-  * [uart-open](uart-open.md)
-  * [uart-set-baud-rate](uart-set-baud-rate.md)
-  * [uart-get-bytes-available](uart-get-bytes-available.md)
-  * [uart-read-byte-array](uart-read-byte-array.md)
-  * [uart-read-string](uart-read-string.md)
-  * [uart-write-byte-array](uart-write-byte-array.md)
-  * [uart-write-string](uart-write-string.md)
-  * [uart-close](uart-close.md)
+  * [uart-open](uart-open)
+  * [uart-set-baud-rate](uart-set-baud-rate)
+  * [uart-get-bytes-available](uart-get-bytes-available)
+  * [uart-read-byte-array](uart-read-byte-array)
+  * [uart-read-string](uart-read-string)
+  * [uart-write-byte-array](uart-write-byte-array)
+  * [uart-write-string](uart-write-string)
+  * [uart-close](uart-close)
 
 ## Sensors
 
 **Accelerometers**
   * ADXL345 
- [Open](learn:libraries:linx:reference:labview:adxl345:open) 
- [Read](learn:libraries:linx:reference:labview:adxl345:read) 
- [Close](learn:libraries:linx:reference:labview:adxl345:close)
+ [Open](adxl345-open) 
+ [Read](adxl345-read) 
+ [Close](adxl345-close)
   * MMS8451 
-  [Open](learn:libraries:linx:reference:labview:mma8451:open) 
- [Read](learn:libraries:linx:reference:labview:mma8451:read) 
- [Close](learn:libraries:linx:reference:labview:mma8451:close)
+  [Open](mma8451-open) 
+ [Read](mma8451-read) 
+ [Close](mma8451-close)
   * MMS8452 
-  [Open](learn:libraries:linx:reference:labview:mma8452:open) 
- [Read](learn:libraries:linx:reference:labview:mma8452:read) 
- [Close](learn:libraries:linx:reference:labview:mma8452:close)
+  [Open](mma8452-open) 
+ [Read](mma8452-read) 
+ [Close](mma8452-close)
   * MPU60X0 
- [Open](learn:libraries:linx:reference:labview:mpu60x0:open) 
- [Read](learn:libraries:linx:reference:labview:mpu60x0:read) 
- [Close](learn:libraries:linx:reference:labview:mpu60x0:close)
+ [Open](mpu60x0-open) 
+ [Read](mpu60x0-read) 
+ [Close](mpu60x0-close)
 
 **Lights**
   * BlinkM 
- [Open](learn:libraries:linx:reference:labview:blinkm:open) 
- [Go To RGB Color Now](learn:libraries:linx:reference:labview:blinkm:go-to-rgb-color-now)
+ [Open](blinkm-open) 
+ [Go To RGB Color Now](blinkm-go-to-rgb-color-now)
   * WS2812 / NeoPixel 
- [Open]([learn:libraries:linx:reference:labview:ws2812:open) 
- [Write One LED](learn:libraries:linx:reference:labview:ws2812:write-one-led) 
- [Write N LEDs](learn:libraries:linx:reference:labview:ws2812:write-n-leds) 
- [Refresh](learn:libraries:linx:reference:labview:ws2812:refresh) 
- [Close](learn:libraries:linx:reference:labview:ws2812:close)
+ [Open](ws2812-open) 
+ [Write One LED](ws2812-write-one-led) 
+ [Write N LEDs](ws2812-write-n-leds) 
+ [Refresh](ws2812-refresh) 
+ [Close](ws2812-close)
 
 **Display**
-  * [seven-segment-display](seven-segment-display.md)
+  * [seven-segment-display](seven-segment-display)
   * SSD1306 
- [Open]([learn:libraries:linx:reference:labview:ssd1306:open) 
- [Enable Charge Pump]([learn:libraries:linx:reference:labview:ssd1306:enable-charge-pump) 
- [Write Data]([learn:libraries:linx:reference:labview:ssd1306:write-data) 
- [Set Display On/Off]([learn:libraries:linx:reference:labview:ssd1306:set-display-on-off) 
- [Set Column Address Range]([learn:libraries:linx:reference:labview:ssd1306:set-column-address-range) 
- [Set Page]([learn:libraries:linx:reference:labview:ssd1306:set-page) 
- [Set Segment Remap]([learn:libraries:linx:reference:labview:ssd1306:set-segment-remap)
- [Set COM Output Scan Direction]([learn:libraries:linx:reference:labview:ssd1306:set-com-output-scan-direction)
- [Set COM Hardware Config]([learn:libraries:linx:reference:labview:ssd1306:set-com-hw-config)
+ [Open](ssd1306-open) 
+ [Enable Charge Pump](ssd1306-enable-charge-pump) 
+ [Write Data](ssd1306-write-data) 
+ [Set Display On/Off](ssd1306-set-display-on-off) 
+ [Set Column Address Range](ssd1306-set-column-address-range) 
+ [Set Page](ssd1306-set-page) 
+ [Set Segment Remap](ssd1306-set-segment-remap)
+ [Set COM Output Scan Direction](ssd1306-set-com-output-scan-direction)
+ [Set COM Hardware Config](ssd1306-set-com-hw-config)
 
 **Distance**
   * Ultrasonic 
- [GH-311]([learn:libraries:linx:reference:labview:ultrasonic:gh-311) 
- [HC-SR04]([learn:libraries:linx:reference:labview:ultrasonic:hc-sr04) 
- [PING)))]([learn:libraries:linx:reference:labview:ultrasonic:ping)
+ [GH-311](ultrasonic-gh-311) 
+ [HC-SR04](ultrasonic-hc-sr04) 
+ [PING)))](ultrasonic-ping)
 
 **Mindstorms**
   * HiTechnic Accelerometer 
- [Open]([learn:libraries:linx:reference:labview:hitechnic:accelerometer:open) 
- [Read]([learn:libraries:linx:reference:labview:hitechnic:accelerometer:read) 
- [Close]([learn:libraries:linx:reference:labview:hitechnic:accelerometer:close)
+ [Open](accelerometer-open) 
+ [Read](accelerometer-read) 
+ [Close](accelerometer-close)
 
 **Misc**
   * DS1307 
-  [Open]([learn:libraries:linx:reference:labview:ds1307:open) 
- [Read]([learn:libraries:linx:reference:labview:ds1307:read) 
- [Write]([learn:libraries:linx:reference:labview:ds1307:close)
-  * [photocell](photocell.md)
-  * [rgb-led](rgb-led.md)
-  * [thumbstick](thumbstick.md)
+  [Open](ds1307-open) 
+ [Read](ds1307-read) 
+ [Write](ds1307-close)
+  * [photocell](photocell)
+  * [rgb-led](rgb-led)
+  * [thumbstick](thumbstick)
 
 **Motion**
   * Servo 
- [Open 1 Channel](learn:libraries:linx:reference:labview:servo:servo-open-one-channel) 
- [Open N Channels]([learn:libraries:linx:reference:labview:servo:servo-open-n-channels) 
- [Set Pulse Width One Channel]([learn:libraries:linx:reference:labview:servo:servo-set-pulse-width-one-channel) 
- [Set Pulse Width N Channels]([learn:libraries:linx:reference:labview:servo:servo-set-pulse-width-n-channels) 
- [Close One Channel]([learn:libraries:linx:reference:labview:servo:servo-close-one-channel) 
- [Close N Channels]([learn:libraries:linx:reference:labview:servo:servo-close-n-channels)
+ [Open 1 Channel](servo-open-one-channel) 
+ [Open N Channels](servo-open-n-channels) 
+ [Set Pulse Width One Channel](servo-set-pulse-width-one-channel) 
+ [Set Pulse Width N Channels](servo-set-pulse-width-n-channels) 
+ [Close One Channel](servo-close-one-channel) 
+ [Close N Channels](servo-close-n-channels)
 
 **Pmods**
   * PmodACL 
- [Open](learn:libraries:linx:reference:labview:pmodacl:open) 
- [Read]([learn:libraries:linx:reference:labview:pmodacl:read) 
- [Close]([learn:libraries:linx:reference:labview:pmodacl:close)
+ [Open](pmodacl-open) 
+ [Read](pmodacl-read) 
+ [Close](pmodacl-close)
   * PmodALS 
- [Open](learn:libraries:linx:reference:labview:pmodals:open) 
- [Read]([learn:libraries:linx:reference:labview:pmodals:read)
+ [Open](pmodals-open) 
+ [Read](pmodals-read)
   * PmodBT2 
- [Open](learn:libraries:linx:reference:labview:pmodbt2:open) 
- [Write/Read]([learn:libraries:linx:reference:labview:pmodbt2:writeread) 
- [Close]([learn:libraries:linx:reference:labview:pmodbt2:close) 
+ [Open](pmodbt2-open) 
+ [Write/Read](pmodbt2-writeread) 
+ [Close](pmodbt2-close) 
   * PmodCMPS 
- [Open](learn:libraries:linx:reference:labview:pmodcmps:open) 
- [Read]([learn:libraries:linx:reference:labview:pmodcmps:read) 
- [Close]([learn:libraries:linx:reference:labview:pmodcmps:close)
+ [Open](pmodcmps-open) 
+ [Read](pmodcmps-read) 
+ [Close](pmodcmps-close)
   * PmodGPS 
- [Open](learn:libraries:linx:reference:labview:pmodgps:open)
- [Read](learn:libraries:linx:reference:labview:pmodgps:read)
+ [Open](pmodgps-open)
+ [Read](pmodgps-read)
   * PmodGYRO 
- [Open](learn:libraries:linx:reference:labview:pmodgyro:open) 
- [Read]([learn:libraries:linx:reference:labview:pmodgyro:read) 
- [Close]([learn:libraries:linx:reference:labview:pmodgyro:close)
+ [Open](pmodgyro-open) 
+ [Read](pmodgyro-read) 
+ [Close](pmodgyro-close)
   * PmodJSTK 
- [Open](learn:libraries:linx:reference:labview:pmodjstk:open) 
- [Read](learn:libraries:linx:reference:labview:pmodjstk:read)
+ [Open](pmodjstk-open) 
+ [Read](pmodjstk-read)
   * PmodMAXSONAR 
- [Open](learn:libraries:linx:reference:labview:pmodmaxsonar:open) 
- [Read]([learn:libraries:linx:reference:labview:pmodmaxsonar:read) 
- [Close]([learn:libraries:linx:reference:labview:pmodmaxsonar:close) 
+ [Open](pmodmaxsonar-open) 
+ [Read](pmodmaxsonar-read) 
+ [Close](pmodmaxsonar-close) 
   * PmodMIC3 
- [Open](learn:libraries:linx:reference:labview:pmodmic3:open) 
- [Read]([learn:libraries:linx:reference:labview:pmodmic3:read)
+ [Open](pmodmic3-open) 
+ [Read](pmodmic3-read)
   * PmodTC1 
- [Open](learn:libraries:linx:reference:labview:pmodtc1:open) 
- [Read]([learn:libraries:linx:reference:labview:pmodtc1:read)
+ [Open](pmodtc1-open) 
+ [Read](pmodtc1-read)
   * PmodTMP3 
- [Open](learn:libraries:linx:reference:labview:pmodtmp3:open) 
- [Read]([learn:libraries:linx:reference:labview:pmodtmp3:read) 
- [Close]([learn:libraries:linx:reference:labview:pmodtmp3:close) 
+ [Open](pmodtmp3-open) 
+ [Read](pmodtmp3-read) 
+ [Close](pmodtmp3-close) 
  
 **Signal Generation**
   * AD9850 
- [Open](learn:libraries:linx:reference:labview:ad9850:open) 
- [Set Frequency and Phase]([learn:libraries:linx:reference:labview:ad9850:set-frequency-and-phase)
+ [Open](ad9850-open) 
+ [Set Frequency and Phase](ad9850-set-frequency-and-phase)
   * LTC2631
- [Open](learn:libraries:linx:reference:labview:ltc2631:open) 
- [Write]([learn:libraries:linx:reference:labview:ltc2631:write)
+ [Open](ltc2631-open) 
+ [Write](ltc2631-write)
 
 **Temperature**
   * TCN75a
- [Open](learn:libraries:linx:reference:labview:tcn75a:open) 
- [Read]([learn:libraries:linx:reference:labview:tcn75a:read)
-  * [thermistor](thermistor.md)
+ [Open](tcn75a-open) 
+ [Read](tcn75a-read)
+  * [thermistor](thermistor)
   * TMP3xPmodACL 
- [TMP35](learn:libraries:linx:reference:labview:tmp3x:tmp35) 
- [TMP36](learn:libraries:linx:reference:labview:tmp3x:tmp36) 
- [TMP37](learn:libraries:linx:reference:labview:tmp3x:tmp37)
+ [TMP35](tmp3x-tmp35) 
+ [TMP36](tmp3x-tmp36) 
+ [TMP37](tmp3x-tmp37)
 
 ## Utilities
 
-  * [custom-command](custom-command.md)
-  * [check-channel](check-channel.md)
-  * [get-device-user-id](get-device-user-id.md)
-  * [set-device-user-id](set-device-user-id.md)
+  * [custom-command](custom-command)
+  * [check-channel](check-channel)
+  * [get-device-user-id](get-device-user-id)
+  * [set-device-user-id](set-device-user-id)
 
 ## Devices
 
-  * [LINX Supported Devices](learn:libraries:linx:supported_devices)
-  * [Raspberry Pi 2](learn:libraries:linx:device:raspberry-pi-2-b)
-  * [BeagleBone Black](learn:libraries:linx:device:beagle-bone-black)
+  * [LINX Supported Devices](supported_devices)
+  * [Raspberry Pi 2](raspberry-pi-2-b-pinout)
+  * [BeagleBone Black](beagle-bone-black-pinout)
 
 ## Protocol
 
-  * [LINX Command Set](learn:libraries:linx:spec:start)
-  * [Device Firmware Reference](learn:libraries:linx:reference:firmware:start)
+  * [LINX Command Set](spec-start)
+  * [Device Firmware Reference](firmware-start)
 
  
  
 ## Related Links
 
-{{page>templates:software:makerhub:linx:related_links#Content&noheader&nofooter}}
 
