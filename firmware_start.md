@@ -4,79 +4,79 @@ The LINX firmware provides a hardware abstraction layer for common peripherals a
 
 ##  Functions 
 **Analog**
-  * [AnalogRead()](analogread.md)
-  * [AnalogSetRef()](analogsetref.md)
+  * [AnalogRead()](fw-analogread)
+  * [AnalogSetRef()](fw-analogsetref)
 
 **Digital**  
-  * [DigitalRead()](digitalread.md)
-  * [DigitalReadPulseWidth()](digitalreadpulsewidth.md)
-  * [DigitalWrite()](digitalwrite.md)
-  * [DigitalWriteSquareWave()](digitalwritesquarewave.md)
+  * [DigitalRead()](fw-digitalread)
+  * [DigitalReadPulseWidth()](fw-digitalreadpulsewidth)
+  * [DigitalWrite()](fw-digitalwrite)
+  * [DigitalWriteSquareWave()](fw-digitalwritesquarewave)
 
 **PWM**
-  * [PwmSetDutyCycle()](pwmsetdutycycle.md)
+  * [PwmSetDutyCycle()](fw-pwmsetdutycycle)
 
 **SPI**
-  * [SpiOpenMaster()](spiopenmaster.md)
-  * [SpiSetBitOrder()](spisetbitorder.md)
-  * [SpiSetMode()](spisetmode.md)
-  * [SpiSetSpeed()](spisetspeed.md)
-  * [SpiWriteRead()](spiwriteread.md)
+  * [SpiOpenMaster()](fw-spiopenmaster)
+  * [SpiSetBitOrder()](fw-spisetbitorder)
+  * [SpiSetMode()](fw-spisetmode)
+  * [SpiSetSpeed()](fw-spisetspeed)
+  * [SpiWriteRead()](fw-spiwriteread)
 
 **I2C**
-  * [I2cOpenMaster()](i2copenmaster.md)
-  * [I2cSetSpeed()](i2csetspeed.md)
-  * [I2cWrite()](i2cwrite.md)
-  * [I2cRead()](i2cread.md)
-  * [I2cClose()](i2cclose.md)
+  * [I2cOpenMaster()](fw-i2copenmaster)
+  * [I2cSetSpeed()](fw-i2csetspeed)
+  * [I2cWrite()](fw-i2cwrite)
+  * [I2cRead()](fw-i2cread)
+  * [I2cClose()](fw-i2cclose)
 
 **UART**
-  * [UartOpen()](uartopen.md)
-  * [UartSetBaudRate()](uartsetbaudrate.md)
-  * [UartGetBytesAvailable()](uartgetbytesavailable.md)
-  * [UartRead()](uartread.md)
-  * [UartWrite()](uartwrite.md)
-  * [UartClose()](uartclose.md)
+  * [UartOpen()](fw-uartopen)
+  * [UartSetBaudRate()](fw-uartsetbaudrate)
+  * [UartGetBytesAvailable()](fw-uartgetbytesavailable)
+  * [UartRead()](fw-uartread)
+  * [UartWrite()](fw-uartwrite)
+  * [UartClose()](fw-uartclose)
 
 **Servo**
-  * [ServoOpen()](servoopen.md)
-  * [ServoSetPulseWidth()](servosetpulsewidth.md)
-  * [ServoClose()](servoclose.md)
+  * [ServoOpen()](fw-servoopen)
+  * [ServoSetPulseWidth()](fw-servosetpulsewidth)
+  * [ServoClose()](fw-servoclose)
 
 **WS2812**
-  * [Ws2812Open()](ws2812open.md)
-  * [Ws2812WriteOnePixel()](ws2812writeonepixel.md)
-  * [Ws2812WriteNPixels()](ws2812writenpixels.md)
-  * [Ws2812Refresh()](ws2812refresh.md)
-  * [Ws2812Close()](ws2812close.md)
+  * [Ws2812Open()](fw-ws2812open)
+  * [Ws2812WriteOnePixel()](fw-ws2812writeonepixel)
+  * [Ws2812WriteNPixels()](fw-ws2812writenpixels)
+  * [Ws2812Refresh()](fw-ws2812refresh)
+  * [Ws2812Close()](fw-ws2812close)
 
 **General**
-  * [ReverseBits()](reversebits.md)
-  * [GetMilliSeconds()](getmilliseconds.md)
-  * [GetSeconds()](getseconds.md)
-  * [DelayMs()](delayms.md)
-  * [NonVolatileWrite()](nonvolatilewrite.md)
-  * [NonVolatileRead()](nonvolatileread.md)
+  * [ReverseBits()](fw-reversebits)
+  * [GetMilliSeconds()](fw-getmilliseconds)
+  * [GetSeconds()](fw-getseconds)
+  * [DelayMs()](fw-delayms)
+  * [NonVolatileWrite()](fw-nonvolatilewrite)
+  * [NonVolatileRead()](fw-nonvolatileread)
 
 **Debug**
-  * [EnableDebug()](enabledebug.md)
-  * [DebugPrint()](debugprint.md)
-  * [DebugPrintPacket()](debugprintpacket.md)
+  * [EnableDebug()](fw-enabledebug)
+  * [DebugPrint()](fw-debugprint)
+  * [DebugPrintPacket()](fw-debugprintpacket)
 
 ##  Variables 
 **Device Identification**
-  * [DeviceFamily](devicefamily.md)
-  * [DeviceID](deviceid.md)
-  * [DeviceNameLen](devicenamelen.md)
-  * [DeviceName](devicename.md)
+  * [DeviceFamily](fw-devicefamily)
+  * [DeviceID](fw-deviceid)
+  * [DeviceNameLen](fw-devicenamelen)
+  * [DeviceName](fw-devicename)
 
 **Constants**
-  * [gpio-constants](gpio-constants.md) 
-  * [analog-constants](analog-constants.md) 
-  * [numeric-constants](numeric-constants.md) 
-  * [bitorder-constants](bitorder-constants.md) 
-  * [i2c-constants](i2c-constants.md) 
-  * [nvs-constants](nvs-constants.md)
+  * [gpio-constants](fw-gpio-constants) 
+  * [analog-constants](fw-analog-constants) 
+  * [numeric-constants](fw-numeric-constants) 
+  * [bitorder-constants](fw-bitorder-constants) 
+  * [i2c-constants](fw-i2c-constants) 
+  * [nvs-constants](fw-nvs-constants)
 
  
 ## Related Links
