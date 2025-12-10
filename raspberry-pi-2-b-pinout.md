@@ -139,6 +139,7 @@ The figure above shows the default LINX mapping for the 40-pin GPIO header on th
 </tr>
 </tbody>
 </table>
+
 **Color legend**
 
 | Chip | Signal |

@@ -315,6 +315,7 @@ Below is the default LINX mapping for the BeagleBone Black expansion headers. Th
 </tr>
 </tbody>
 </table>
+
 **Color legend**
 
 | Chip | Signal |
