@@ -315,58 +315,20 @@ Below is the default LINX mapping for the BeagleBone Black expansion headers. Th
 </tr>
 </tbody>
 </table>
-<table border="0">
-<thead>
-<tr>
-<th align="left" colspan="2">Color legend</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td width="18"><img alt="ffa500" height="14" src="assets/color-chips/ffa500.png" width="14"/> </td>
-<td>3.3 V</td>
-</tr>
-<tr>
-<td width="18"><img alt="ff5252" height="14" src="assets/color-chips/ff5252.png" width="14"/> </td>
-<td>5 V / SYS 5 V</td>
-</tr>
-<tr>
-<td width="18"><img alt="fff59d" height="14" src="assets/color-chips/fff59d.png" width="14"/> </td>
-<td>UART</td>
-</tr>
-<tr>
-<td width="18"><img alt="81d4fa" height="14" src="assets/color-chips/81d4fa.png" width="14"/> </td>
-<td>SPI</td>
-</tr>
-<tr>
-<td width="18"><img alt="1e88e5" height="14" src="assets/color-chips/1e88e5.png" width="14"/> </td>
-<td>I<sub>2</sub>C</td>
-</tr>
-<tr>
-<td width="18"><img alt="c8e6c9" height="14" src="assets/color-chips/c8e6c9.png" width="14"/> </td>
-<td>LINX DIO</td>
-</tr>
-<tr>
-<td width="18"><img alt="f8bbd0" height="14" src="assets/color-chips/f8bbd0.png" width="14"/> </td>
-<td>PWM</td>
-</tr>
-<tr>
-<td width="18"><img alt="d1c4e9" height="14" src="assets/color-chips/d1c4e9.png" width="14"/> </td>
-<td>Analog input / ADC</td>
-</tr>
-<tr>
-<td width="18"><img alt="bdbdbd" height="14" src="assets/color-chips/bdbdbd.png" width="14"/> </td>
-<td>Power control</td>
-</tr>
-<tr>
-<td width="18"><img alt="000000" height="14" src="assets/color-chips/000000.png" width="14"/> </td>
-<td>Ground</td>
-</tr>
-<tr>
-<td width="18"><img alt="ffffff" height="14" src="assets/color-chips/ffffff.png" width="14"/> </td>
-<td>Reserved / not connected</td>
-</tr>
-</tbody>
-</table>
+**Color legend**
+
+| Chip | Signal |
+| --- | --- |
+| <img alt="3.3 V chip" height="14" src="assets/color-chips/ffa500.png" width="14"/> | 3.3 V |
+| <img alt="5 V chip" height="14" src="assets/color-chips/ff5252.png" width="14"/> | 5 V / SYS 5 V |
+| <img alt="UART chip" height="14" src="assets/color-chips/fff59d.png" width="14"/> | UART |
+| <img alt="SPI chip" height="14" src="assets/color-chips/81d4fa.png" width="14"/> | SPI |
+| <img alt="I2C chip" height="14" src="assets/color-chips/1e88e5.png" width="14"/> | I<sub>2</sub>C |
+| <img alt="LINX DIO chip" height="14" src="assets/color-chips/c8e6c9.png" width="14"/> | LINX DIO |
+| <img alt="PWM chip" height="14" src="assets/color-chips/f8bbd0.png" width="14"/> | PWM |
+| <img alt="Analog chip" height="14" src="assets/color-chips/d1c4e9.png" width="14"/> | Analog input / ADC |
+| <img alt="Power control chip" height="14" src="assets/color-chips/bdbdbd.png" width="14"/> | Power control |
+| <img alt="Ground chip" height="14" src="assets/color-chips/000000.png" width="14"/> | Ground |
+| <img alt="Reserved chip" height="14" src="assets/color-chips/ffffff.png" width="14"/> | Reserved / not connected |
 
 &gt; **Tip:** Many P8 pins remain reserved for MMC/HDMI by default. If you need additional I/O, disable the conflicting cape overlays in your BeagleBone Black device tree before repurposing those pins.
