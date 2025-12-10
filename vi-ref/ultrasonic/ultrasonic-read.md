@@ -63,11 +63,11 @@
 
 ##  Related Links 
 
-[gh-311](gh-311.md) 
+[gh-311](vi-ref/ultrasonic/ultrasonic-gh-311) 
  
-[hc-sr04](hc-sr04.md) 
+[hc-sr04](vi-ref/ultrasonic/ultrasonic-hc-sr04) 
  
-[ping](ping.md) 
+[ping](vi-ref/ultrasonic/ultrasonic-ping) 
  
-[VI Reference](../start.md) 
+[VI Reference](vi_start) 
 

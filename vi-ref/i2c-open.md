@@ -49,11 +49,11 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[i2c-close](i2c-close.md) 
+[i2c-close](vi-ref/i2c-close) 
  
-[i2c-read](i2c-read.md) 
+[i2c-read](vi-ref/i2c-read) 
  
-[i2c-write](i2c-write.md) 
+[i2c-write](vi-ref/i2c-write) 
  
-[VI Reference](start.md) 
+[VI Reference](vi_start) 
 

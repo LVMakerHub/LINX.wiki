@@ -57,13 +57,13 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[close](close.md) 
+[close](vi-ref/ws2812/ws2812-close) 
  
-[open](open.md) 
+[open](vi-ref/ws2812/ws2812-open) 
  
-[refresh](refresh.md) 
+[refresh](vi-ref/ws2812/ws2812-refresh) 
  
-[write-n-leds](write-n-leds.md) 
+[write-n-leds](vi-ref/ws2812/ws2812-write-n-leds) 
  
-[VI Reference](../start.md) 
+[VI Reference](vi_start) 
 

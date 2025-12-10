@@ -47,11 +47,11 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[i2c-open](i2c-open.md) 
+[i2c-open](vi-ref/i2c-open) 
  
-[i2c-read](i2c-read.md) 
+[i2c-read](vi-ref/i2c-read) 
  
-[i2c-write](i2c-write.md) 
+[i2c-write](vi-ref/i2c-write) 
  
-[VI Reference](start.md) 
+[VI Reference](vi_start) 
 

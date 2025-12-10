@@ -57,7 +57,7 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[open](open.md) 
+[open](vi-ref/pmodtc1/pmodtc1-open) 
  
-[VI Reference](../start.md) 
+[VI Reference](vi_start) 
 

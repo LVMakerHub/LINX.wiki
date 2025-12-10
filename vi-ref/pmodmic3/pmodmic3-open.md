@@ -51,7 +51,7 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[read](read.md) 
+[read](vi-ref/pmodmic3/pmodmic3-read) 
  
-[VI Reference](../start.md) 
+[VI Reference](vi_start) 
 

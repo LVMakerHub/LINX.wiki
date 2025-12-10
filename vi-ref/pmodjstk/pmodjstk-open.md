@@ -46,7 +46,7 @@ Contains error information.  This output provides standard error out functionali
 
 ##  Related Links 
 
-[read](read.md) 
+[read](vi-ref/pmodjstk/pmodjstk-read) 
  
-[VI Reference](../start.md) 
+[VI Reference](vi_start) 
 

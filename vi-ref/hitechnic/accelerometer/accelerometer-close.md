@@ -51,9 +51,9 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[open](open.md) 
+[open](vi-ref/hitechnic/accelerometer/accelerometer-open) 
  
-[read](read.md) 
+[read](vi-ref/hitechnic/accelerometer/accelerometer-read) 
  
-[VI Reference](../../start.md) 
+[VI Reference](vi_start) 
 

@@ -53,31 +53,31 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[2d-bool-array-to-image-data-helper](2d-bool-array-to-image-data-helper.md) 
+[2d-bool-array-to-image-data-helper](vi-ref/ssd1306/ssd1306-2d-bool-array-to-image-data-helper) 
  
-[channels-fgv](channels-fgv.md) 
+[channels-fgv](vi-ref/ssd1306/ssd1306-channels-fgv) 
  
-[digilent-basic-io-shield---oled-config](digilent-basic-io-shield---oled-config.md) 
+[digilent-basic-io-shield---oled-config](vi-ref/ssd1306/ssd1306-digilent-basic-io-shield---oled-config) 
  
-[digilent-basic-io-shield---oled-draw-bool-array](digilent-basic-io-shield---oled-draw-bool-array.md) 
+[digilent-basic-io-shield---oled-draw-bool-array](vi-ref/ssd1306/ssd1306-digilent-basic-io-shield---oled-draw-bool-array) 
  
-[enable-charge-pump](enable-charge-pump.md) 
+[enable-charge-pump](vi-ref/ssd1306/ssd1306-enable-charge-pump) 
  
-[open](open.md) 
+[open](vi-ref/ssd1306/ssd1306-open) 
  
-[png-to-bool-array](png-to-bool-array.md) 
+[png-to-bool-array](vi-ref/ssd1306/ssd1306-png-to-bool-array) 
  
-[set-com-hw-config](set-com-hw-config.md) 
+[set-com-hw-config](vi-ref/ssd1306/ssd1306-set-com-hw-config) 
  
-[set-com-output-scan-direction](set-com-output-scan-direction.md) 
+[set-com-output-scan-direction](vi-ref/ssd1306/ssd1306-set-com-output-scan-direction) 
  
-[set-display-on-off](set-display-on-off.md) 
+[set-display-on-off](vi-ref/ssd1306/ssd1306-set-display-on-off) 
  
-[set-page](set-page.md) 
+[set-page](vi-ref/ssd1306/ssd1306-set-page) 
  
-[set-segment-remap](set-segment-remap.md) 
+[set-segment-remap](vi-ref/ssd1306/ssd1306-set-segment-remap) 
  
-[write-data](write-data.md) 
+[write-data](vi-ref/ssd1306/ssd1306-write-data) 
  
-[VI Reference](../start.md) 
+[VI Reference](vi_start) 
 

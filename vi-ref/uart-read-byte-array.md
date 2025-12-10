@@ -57,19 +57,19 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[uart-close](uart-close.md) 
+[uart-close](vi-ref/uart-close) 
  
-[uart-get-bytes-available](uart-get-bytes-available.md) 
+[uart-get-bytes-available](vi-ref/uart-get-bytes-available) 
  
-[uart-open](uart-open.md) 
+[uart-open](vi-ref/uart-open) 
  
-[uart-read-string](uart-read-string.md) 
+[uart-read-string](vi-ref/uart-read-string) 
  
-[uart-set-baud-rate](uart-set-baud-rate.md) 
+[uart-set-baud-rate](vi-ref/uart-set-baud-rate) 
  
-[uart-write-byte-array](uart-write-byte-array.md) 
+[uart-write-byte-array](vi-ref/uart-write-byte-array) 
  
-[uart-write-string](uart-write-string.md) 
+[uart-write-string](vi-ref/uart-write-string) 
  
-[VI Reference](start.md) 
+[VI Reference](vi_start) 
 

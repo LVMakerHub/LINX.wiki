@@ -63,9 +63,9 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[close](close.md) 
+[close](vi-ref/mma8452/mma8452-close) 
  
-[open](open.md) 
+[open](vi-ref/mma8452/mma8452-open) 
  
-[VI Reference](../start.md) 
+[VI Reference](vi_start) 
 

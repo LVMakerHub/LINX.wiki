@@ -51,9 +51,9 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[open-local](open-local.md) 
+[open-local](vi-ref/open-local) 
  
-[open-tcp](open-tcp.md) 
+[open-tcp](vi-ref/open-tcp) 
  
-[VI Reference](start.md) 
+[VI Reference](vi_start) 
 

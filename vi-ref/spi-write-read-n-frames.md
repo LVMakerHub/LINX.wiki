@@ -85,11 +85,11 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[spi-configure](spi-configure.md) 
+[spi-configure](vi-ref/spi-configure) 
  
-[spi-open](spi-open.md) 
+[spi-open](vi-ref/spi-open) 
  
-[spi-write-read-1-frame](spi-write-read-1-frame.md) 
+[spi-write-read-1-frame](vi-ref/spi-write-read-1-frame) 
  
-[VI Reference](start.md) 
+[VI Reference](vi_start) 
 

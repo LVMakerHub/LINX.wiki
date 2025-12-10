@@ -51,9 +51,9 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[close](close.md) 
+[close](vi-ref/pmodcmps/pmodcmps-close) 
  
-[open](open.md) 
+[open](vi-ref/pmodcmps/pmodcmps-open) 
  
-[VI Reference](../start.md) 
+[VI Reference](vi_start) 
 

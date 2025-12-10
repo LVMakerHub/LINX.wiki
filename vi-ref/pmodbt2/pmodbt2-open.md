@@ -46,9 +46,9 @@ Contains error information.  This output provides standard error out functionali
 
 ##  Related Links 
 
-[close](close.md) 
+[close](vi-ref/pmodbt2/pmodbt2-close) 
  
-[writeread](writeread.md) 
+[writeread](vi-ref/pmodbt2/pmodbt2-writeread) 
  
-[VI Reference](../start.md) 
+[VI Reference](vi_start) 
 

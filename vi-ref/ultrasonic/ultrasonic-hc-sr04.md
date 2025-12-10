@@ -63,11 +63,11 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[gh-311](gh-311.md) 
+[gh-311](vi-ref/ultrasonic/ultrasonic-gh-311) 
  
-[ping](ping.md) 
+[ping](vi-ref/ultrasonic/ultrasonic-ping) 
  
-[read](read.md) 
+[read](vi-ref/ultrasonic/ultrasonic-read) 
  
-[VI Reference](../start.md) 
+[VI Reference](vi_start) 
 

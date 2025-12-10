@@ -57,9 +57,9 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[open](open.md) 
+[open](vi-ref/ds1307/ds1307-open) 
  
-[write](write.md) 
+[write](vi-ref/ds1307/ds1307-write) 
  
-[VI Reference](../start.md) 
+[VI Reference](vi_start) 
 

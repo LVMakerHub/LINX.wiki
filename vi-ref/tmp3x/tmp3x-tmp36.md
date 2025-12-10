@@ -57,9 +57,9 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[tmp35](tmp35.md) 
+[tmp35](vi-ref/tmp3x/tmp3x-tmp35) 
  
-[tmp37](tmp37.md) 
+[tmp37](vi-ref/tmp3x/tmp3x-tmp37) 
  
-[VI Reference](../start.md) 
+[VI Reference](vi_start) 
 

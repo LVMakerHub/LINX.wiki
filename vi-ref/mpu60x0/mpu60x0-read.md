@@ -69,17 +69,17 @@ Returns temperature data in C from the MPU60X0.
 
 ##  Related Links 
 
-[close](close.md) 
+[close](vi-ref/mpu60x0/mpu60x0-close) 
  
-[open](open.md) 
+[open](vi-ref/mpu60x0/mpu60x0-open) 
  
-[set-clock-source](set-clock-source.md) 
+[set-clock-source](vi-ref/mpu60x0/mpu60x0-set-clock-source) 
  
-[set-fullscale-accel-range](set-fullscale-accel-range.md) 
+[set-fullscale-accel-range](vi-ref/mpu60x0/mpu60x0-set-fullscale-accel-range) 
  
-[set-fullscale-gyro-range](set-fullscale-gyro-range.md) 
+[set-fullscale-gyro-range](vi-ref/mpu60x0/mpu60x0-set-fullscale-gyro-range) 
  
-[set-sleep-enabled](set-sleep-enabled.md) 
+[set-sleep-enabled](vi-ref/mpu60x0/mpu60x0-set-sleep-enabled) 
  
-[VI Reference](../start.md) 
+[VI Reference](vi_start) 
 

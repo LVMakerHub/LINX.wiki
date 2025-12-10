@@ -57,11 +57,11 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[close](close.md) 
+[close](vi-ref/mma8451/mma8451-close) 
  
-[open](open.md) 
+[open](vi-ref/mma8451/mma8451-open) 
  
-[read](read.md) 
+[read](vi-ref/mma8451/mma8451-read) 
  
-[VI Reference](../start.md) 
+[VI Reference](vi_start) 
 

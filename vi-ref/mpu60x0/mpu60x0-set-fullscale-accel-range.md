@@ -57,17 +57,17 @@
 
 ##  Related Links 
 
-[close](close.md) 
+[close](vi-ref/mpu60x0/mpu60x0-close) 
  
-[open](open.md) 
+[open](vi-ref/mpu60x0/mpu60x0-open) 
  
-[read](read.md) 
+[read](vi-ref/mpu60x0/mpu60x0-read) 
  
-[set-clock-source](set-clock-source.md) 
+[set-clock-source](vi-ref/mpu60x0/mpu60x0-set-clock-source) 
  
-[set-fullscale-gyro-range](set-fullscale-gyro-range.md) 
+[set-fullscale-gyro-range](vi-ref/mpu60x0/mpu60x0-set-fullscale-gyro-range) 
  
-[set-sleep-enabled](set-sleep-enabled.md) 
+[set-sleep-enabled](vi-ref/mpu60x0/mpu60x0-set-sleep-enabled) 
  
-[VI Reference](../start.md) 
+[VI Reference](vi_start) 
 

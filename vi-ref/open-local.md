@@ -39,9 +39,9 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[open-serial](open-serial.md) 
+[open-serial](vi-ref/open-serial) 
  
-[open-tcp](open-tcp.md) 
+[open-tcp](vi-ref/open-tcp) 
  
-[VI Reference](start.md) 
+[VI Reference](vi_start) 
 

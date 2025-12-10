@@ -63,9 +63,9 @@ Contains error information.  This output provides standard error out functionali
 
 ##  Related Links 
 
-[close](close.md) 
+[close](vi-ref/pmodgps/pmodgps-close) 
  
-[open](open.md) 
+[open](vi-ref/pmodgps/pmodgps-open) 
  
-[VI Reference](../start.md) 
+[VI Reference](vi_start) 
 

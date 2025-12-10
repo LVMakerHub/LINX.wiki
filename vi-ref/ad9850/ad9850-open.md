@@ -45,7 +45,7 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[set-frequency-and-phase](set-frequency-and-phase.md) 
+[set-frequency-and-phase](vi-ref/ad9850/ad9850-set-frequency-and-phase) 
  
-[VI Reference](../start.md) 
+[VI Reference](vi_start) 
 

@@ -57,11 +57,11 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[hc-sr04](hc-sr04.md) 
+[hc-sr04](vi-ref/ultrasonic/ultrasonic-hc-sr04) 
  
-[ping](ping.md) 
+[ping](vi-ref/ultrasonic/ultrasonic-ping) 
  
-[read](read.md) 
+[read](vi-ref/ultrasonic/ultrasonic-read) 
  
-[VI Reference](../start.md) 
+[VI Reference](vi_start) 
 

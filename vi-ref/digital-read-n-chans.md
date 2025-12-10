@@ -51,17 +51,17 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[digital-close](digital-close.md) 
+[digital-close](vi-ref/digital-close) 
  
-[digital-read-1-chan](digital-read-1-chan.md) 
+[digital-read-1-chan](vi-ref/digital-read-1-chan) 
  
-[digital-read-pulse-width](digital-read-pulse-width.md) 
+[digital-read-pulse-width](vi-ref/digital-read-pulse-width) 
  
-[digital-write-1-chan](digital-write-1-chan.md) 
+[digital-write-1-chan](vi-ref/digital-write-1-chan) 
  
-[digital-write-n-chans](digital-write-n-chans.md) 
+[digital-write-n-chans](vi-ref/digital-write-n-chans) 
  
-[digital-write-square-wave](digital-write-square-wave.md) 
+[digital-write-square-wave](vi-ref/digital-write-square-wave) 
  
-[VI Reference](start.md) 
+[VI Reference](vi_start) 
 

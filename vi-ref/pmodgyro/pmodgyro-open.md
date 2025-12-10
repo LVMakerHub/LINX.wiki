@@ -63,9 +63,9 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[close](close.md) 
+[close](vi-ref/pmodgyro/pmodgyro-close) 
  
-[read](read.md) 
+[read](vi-ref/pmodgyro/pmodgyro-read) 
  
-[VI Reference](../start.md) 
+[VI Reference](vi_start) 
 
