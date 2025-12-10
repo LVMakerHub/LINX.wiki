@@ -5,7 +5,7 @@
  
 Read distance in inches from the PmodMAXSONAR.
 
-![read.png](read.png)
+![read.png](vi-ref/pmodmaxsonar/read.png)
 
 ## Inputs
 

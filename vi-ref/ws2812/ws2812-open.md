@@ -11,7 +11,7 @@ WF32 must use pin 11 as the data channel
 Max32 must use pin 43 if jumper JP4 is set to slave and 51 if JP4 is set to master.
 
 
-![open.png](open.png)
+![open.png](vi-ref/ws2812/open.png)
 
 ## Inputs
 

@@ -9,7 +9,7 @@ For example on myRIO:
 A/I2C maps to LINX I2C Channel 0  
 B/I2C maps to LINX I2C Channel 1
 
-![i2c-open.png](i2c-open.png)
+![i2c-open.png](vi-ref/i2c-open.png)
 
 ## Inputs
 

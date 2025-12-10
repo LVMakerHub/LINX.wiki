@@ -5,7 +5,7 @@
  
 Configure the COM pin and Left/Right Remap settings.
 
-![set-com-hw-config.png](set-com-hw-config.png)
+![set-com-hw-config.png](vi-ref/ssd1306/set-com-hw-config.png)
 
 ## Inputs
 

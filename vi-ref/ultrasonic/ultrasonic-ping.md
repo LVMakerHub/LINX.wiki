@@ -5,7 +5,7 @@
  
 Read distance using the PING))) ultrasonic distance sensor.
 
-![ping.png](ping.png)
+![ping.png](vi-ref/ultrasonic/ping.png)
 
 ## Inputs
 

@@ -7,7 +7,7 @@ Initializes the MPU-60X0 device setting the clock source and the full ranges for
 
 Original Code Contributed By NathanB
 
-![open.png](open.png)
+![open.png](vi-ref/mpu60x0/open.png)
 
 ## Inputs
 

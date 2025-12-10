@@ -5,7 +5,7 @@
  
 Read the voltage from the PmodMIC3.
 
-![read.png](read.png)
+![read.png](vi-ref/pmodmic3/read.png)
 
 ## Inputs
 

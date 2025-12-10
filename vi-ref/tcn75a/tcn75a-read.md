@@ -5,7 +5,7 @@
  
 Read temperature from the TCN75A.
 
-![read.png](read.png)
+![read.png](vi-ref/tcn75a/read.png)
 
 ## Inputs
 

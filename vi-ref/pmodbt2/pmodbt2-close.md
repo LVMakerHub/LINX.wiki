@@ -5,7 +5,7 @@
  
 Close the UART channel associated with the PmodBT2.
 
-![close.png](close.png)
+![close.png](vi-ref/pmodbt2/close.png)
 
 ## Inputs
 

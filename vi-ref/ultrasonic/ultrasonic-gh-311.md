@@ -5,7 +5,7 @@
  
 Read distance using the GH-311 ultrasonic distance sensor.
 
-![gh-311.png](gh-311.png)
+![gh-311.png](vi-ref/ultrasonic/gh-311.png)
 
 ## Inputs
 

@@ -5,7 +5,7 @@
  
 
 
-![digilent-basic-io-shield---oled-config.png](digilent-basic-io-shield---oled-config.png)
+![digilent-basic-io-shield---oled-config.png](vi-ref/ssd1306/digilent-basic-io-shield---oled-config.png)
 
 ## Inputs
 

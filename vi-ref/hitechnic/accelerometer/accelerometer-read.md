@@ -5,7 +5,7 @@
  
 Read a single point of data containing the X, Y and Z axis of acceleration (in g) from the HiTechnic accelerometer.
 
-![read.png](read.png)
+![read.png](vi-ref/hitechnic/accelerometer/read.png)
 
 ## Inputs
 

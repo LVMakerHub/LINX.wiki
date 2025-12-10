@@ -5,7 +5,7 @@
  
 Close the ADXL345 and optionally close the I2C master.
 
-![close.png](close.png)
+![close.png](vi-ref/adxl345/close.png)
 
 ## Inputs
 

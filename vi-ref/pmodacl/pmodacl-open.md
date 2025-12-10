@@ -5,7 +5,7 @@
  
 Open the I2C master and initalize the PmodACL.
 
-![open.png](open.png)
+![open.png](vi-ref/pmodacl/open.png)
 
 ## Inputs
 

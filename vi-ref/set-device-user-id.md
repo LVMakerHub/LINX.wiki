@@ -5,7 +5,7 @@
  
 Set the device's numeric user ID.
 
-![set-device-user-id.png](set-device-user-id.png)
+![set-device-user-id.png](vi-ref/set-device-user-id.png)
 
 ## Inputs
 

@@ -5,7 +5,7 @@
  
 Read the cold junction temperature and thermocouple temperature from the PmodTC1.
 
-![read.png](read.png)
+![read.png](vi-ref/pmodtc1/read.png)
 
 ## Inputs
 

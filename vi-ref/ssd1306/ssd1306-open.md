@@ -17,7 +17,7 @@ Open the SPI master, initialize the SSD1306 and bring it out of reset.
 
 <b>DC Channel </b>specifies the LINX device DO channel that controls the SSD1306 DC input.
 
-![open.png](open.png)
+![open.png](vi-ref/ssd1306/open.png)
 
 ## Inputs
 

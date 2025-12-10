@@ -9,7 +9,7 @@ If the LINX device has more than one I2C master the logical first I2C master is 
 
 Orignal code contributed by SEbstein.
 
-![open.png](open.png)
+![open.png](vi-ref/mma8451/open.png)
 
 ## Inputs
 

@@ -5,7 +5,7 @@
  
 Read the relative value (0-100) from a photocell.
 
-![photocell.png](photocell.png)
+![photocell.png](vi-ref/photocell.png)
 
 ## Inputs
 

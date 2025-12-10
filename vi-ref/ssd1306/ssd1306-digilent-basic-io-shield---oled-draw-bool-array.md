@@ -5,7 +5,7 @@
  
 
 
-![digilent-basic-io-shield---oled-draw-bool-array.png](digilent-basic-io-shield---oled-draw-bool-array.png)
+![digilent-basic-io-shield---oled-draw-bool-array.png](vi-ref/ssd1306/digilent-basic-io-shield---oled-draw-bool-array.png)
 
 ## Inputs
 

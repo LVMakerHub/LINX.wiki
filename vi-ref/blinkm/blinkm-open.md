@@ -5,7 +5,7 @@
  
 Open the I2C master and initialize the BlinkM.
 
-![open.png](open.png)
+![open.png](vi-ref/blinkm/open.png)
 
 ## Inputs
 

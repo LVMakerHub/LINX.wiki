@@ -5,7 +5,7 @@
  
 Open the specified UART channel connected to the PmodMAXSONAR.
 
-![open.png](open.png)
+![open.png](vi-ref/pmodmaxsonar/open.png)
 
 ## Inputs
 

@@ -5,7 +5,7 @@
  
 Close the MMA8451 and optionally close the I2C master.
 
-![close.png](close.png)
+![close.png](vi-ref/mma8451/close.png)
 
 ## Inputs
 

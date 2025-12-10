@@ -5,7 +5,7 @@
  
 
 
-![png-to-bool-array.png](png-to-bool-array.png)
+![png-to-bool-array.png](vi-ref/ssd1306/png-to-bool-array.png)
 
 ## Inputs
 

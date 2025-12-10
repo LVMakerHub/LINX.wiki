@@ -5,7 +5,7 @@
  
 Read the values of the specified digital input channels.
 
-![servo-close-n-channels.png](servo-close-n-channels.png)
+![servo-close-n-channels.png](vi-ref/servo/servo-close-n-channels.png)
 
 ## Inputs
 

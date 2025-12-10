@@ -5,7 +5,7 @@
  
 Open the I2C master and initialize the HiTechnic Minstrorm Accelerometer.
 
-![open.png](open.png)
+![open.png](vi-ref/hitechnic/accelerometer/open.png)
 
 ## Inputs
 

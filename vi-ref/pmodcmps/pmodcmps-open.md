@@ -5,7 +5,7 @@
  
 Open the specified I2C channel and initalize the PmodCMPS by powering it on.
 
-![open.png](open.png)
+![open.png](vi-ref/pmodcmps/open.png)
 
 ## Inputs
 

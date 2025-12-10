@@ -5,7 +5,7 @@
  
 Read the time from DS1307.  
 
-![read.png](read.png)
+![read.png](vi-ref/ds1307/read.png)
 
 ## Inputs
 

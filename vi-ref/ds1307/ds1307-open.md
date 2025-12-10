@@ -5,7 +5,7 @@
  
 Open the I2C master and initialize the DS1307.
 
-![open.png](open.png)
+![open.png](vi-ref/ds1307/open.png)
 
 ## Inputs
 

@@ -5,7 +5,7 @@
  
 Enabled the SSD1306's internal charge pump.
 
-![enable-charge-pump.png](enable-charge-pump.png)
+![enable-charge-pump.png](vi-ref/ssd1306/enable-charge-pump.png)
 
 ## Inputs
 

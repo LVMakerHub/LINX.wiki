@@ -5,7 +5,7 @@
  
 Read X, Y and Z axis of acceleration data (in g's) from the ADXL345.
 
-![read.png](read.png)
+![read.png](vi-ref/adxl345/read.png)
 
 ## Inputs
 

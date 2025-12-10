@@ -5,7 +5,7 @@
  
 Set the analog input reference voltage.  Supported modes (internal/external) and values depend on the LINX device.
 
-![analog-set-reference-voltage.png](analog-set-reference-voltage.png)
+![analog-set-reference-voltage.png](vi-ref/analog-set-reference-voltage.png)
 
 ## Inputs
 

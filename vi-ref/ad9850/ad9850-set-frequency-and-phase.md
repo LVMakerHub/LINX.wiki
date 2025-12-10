@@ -5,7 +5,7 @@
  
 Set the frequency and phase of the AD9850 output signal.
 
-![set-frequency-and-phase.png](set-frequency-and-phase.png)
+![set-frequency-and-phase.png](vi-ref/ad9850/set-frequency-and-phase.png)
 
 ## Inputs
 

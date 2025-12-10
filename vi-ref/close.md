@@ -5,7 +5,7 @@
  
 Close the connection to the remote LINX device and free any local I/O resources.
 
-![close.png](close.png)
+![close.png](vi-ref/close.png)
 
 ## Inputs
 

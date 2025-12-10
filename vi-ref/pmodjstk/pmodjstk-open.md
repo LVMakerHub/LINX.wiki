@@ -5,7 +5,7 @@
  
 Opens the specified SPI channel and initializes the PmodJSTK.
 
-![open.png](open.png)
+![open.png](vi-ref/pmodjstk/open.png)
 
 ## Inputs
 

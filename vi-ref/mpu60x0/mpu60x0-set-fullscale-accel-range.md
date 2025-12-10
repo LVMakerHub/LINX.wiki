@@ -5,7 +5,7 @@
  
 
 
-![set-fullscale-accel-range.png](set-fullscale-accel-range.png)
+![set-fullscale-accel-range.png](vi-ref/mpu60x0/set-fullscale-accel-range.png)
 
 ## Inputs
 

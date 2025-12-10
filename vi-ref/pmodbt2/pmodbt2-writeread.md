@@ -5,7 +5,7 @@
  
 Optionally send a command to the PmodBT2, then read the specified number of bytes from the PmodBT2.
 
-![writeread.png](writeread.png)
+![writeread.png](vi-ref/pmodbt2/writeread.png)
 
 ## Inputs
 

@@ -5,7 +5,7 @@
  
 Set the BlinkM's RGB color immediatly.
 
-![go-to-rgb-color-now.png](go-to-rgb-color-now.png)
+![go-to-rgb-color-now.png](vi-ref/blinkm/go-to-rgb-color-now.png)
 
 ## Inputs
 

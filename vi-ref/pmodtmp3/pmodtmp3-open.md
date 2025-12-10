@@ -5,7 +5,7 @@
  
 Open the specified I2C channel and initialize the PmodTMP3.
 
-![open.png](open.png)
+![open.png](vi-ref/pmodtmp3/open.png)
 
 ## Inputs
 

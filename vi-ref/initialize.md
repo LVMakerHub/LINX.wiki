@@ -5,7 +5,7 @@
  
 Start a LINX session with programmatically configurable I/O settings.  This mode is useful for overrideing the LINX Open VI's default behaviour.
 
-![initialize.png](initialize.png)
+![initialize.png](vi-ref/initialize.png)
 
 ## Inputs
 

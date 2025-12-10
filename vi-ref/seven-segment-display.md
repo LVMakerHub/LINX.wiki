@@ -5,7 +5,7 @@
  
 Write a character to a seven segment display using digital output pins.  If a multi character string is pass into 'Character' this vi writest he last character.  If the selected character cannot be rendered on a seven segment display all segments will turn off.
 
-![seven-segment-display.png](seven-segment-display.png)
+![seven-segment-display.png](vi-ref/seven-segment-display.png)
 
 ## Inputs
 

@@ -5,7 +5,7 @@
  
 Send Who Am I command to MMA8451.  This command is useful to ensure the correct slave address is used and that the device is out of reset.
 
-![who-am-i.png](who-am-i.png)
+![who-am-i.png](vi-ref/mma8451/who-am-i.png)
 
 ## Inputs
 

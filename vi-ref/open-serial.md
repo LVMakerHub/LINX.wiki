@@ -5,7 +5,7 @@
  
 Open a serial connection to a remote LINX device.
 
-![open-serial.png](open-serial.png)
+![open-serial.png](vi-ref/open-serial.png)
 
 ## Inputs
 

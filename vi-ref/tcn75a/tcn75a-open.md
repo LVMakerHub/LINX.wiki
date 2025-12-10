@@ -5,7 +5,7 @@
  
 Open the specified I2C channel and initialize the TCN75A.
 
-![open.png](open.png)
+![open.png](vi-ref/tcn75a/open.png)
 
 ## Inputs
 

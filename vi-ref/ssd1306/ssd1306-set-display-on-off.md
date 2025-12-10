@@ -5,7 +5,7 @@
  
 Turn the SSD1306 display on or off.
 
-![set-display-on-off.png](set-display-on-off.png)
+![set-display-on-off.png](vi-ref/ssd1306/set-display-on-off.png)
 
 ## Inputs
 

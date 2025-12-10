@@ -5,7 +5,7 @@
  
 Transmit an unsigned byte array on the specified UART channel.
 
-![uart-write-byte-array.png](uart-write-byte-array.png)
+![uart-write-byte-array.png](vi-ref/uart-write-byte-array.png)
 
 ## Inputs
 

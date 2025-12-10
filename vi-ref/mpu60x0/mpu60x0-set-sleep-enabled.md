@@ -5,7 +5,7 @@
  
 
 
-![set-sleep-enabled.png](set-sleep-enabled.png)
+![set-sleep-enabled.png](vi-ref/mpu60x0/set-sleep-enabled.png)
 
 ## Inputs
 

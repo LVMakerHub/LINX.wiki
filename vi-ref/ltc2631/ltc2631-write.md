@@ -9,7 +9,7 @@ DAC Resolution Ticks is used to set the number of DAC ticks and should be equal 
 
 Full Scale Voltage is the full scale voltage range the the DAC is capable of outputtting.  This depends on the   DAC model and supply voltage.
 
-![write.png](write.png)
+![write.png](vi-ref/ltc2631/write.png)
 
 ## Inputs
 

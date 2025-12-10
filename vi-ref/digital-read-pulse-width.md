@@ -5,7 +5,7 @@
  
 Read a digital pulse width.   Use the Stimulus input to specify a pulse type to send before measuring the response pulse.
 
-![digital-read-pulse-width.png](digital-read-pulse-width.png)
+![digital-read-pulse-width.png](vi-ref/digital-read-pulse-width.png)
 
 ## Inputs
 

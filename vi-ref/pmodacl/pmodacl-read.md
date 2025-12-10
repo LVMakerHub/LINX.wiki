@@ -5,7 +5,7 @@
  
 Read acceleration data (in g's) from the PmodACL.
 
-![read.png](read.png)
+![read.png](vi-ref/pmodacl/read.png)
 
 ## Inputs
 

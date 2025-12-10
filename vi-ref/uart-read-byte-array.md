@@ -5,7 +5,7 @@
  
 Read the specified number of bytes from the specified UART channel's receive buffer as a byte array.
 
-![uart-read-byte-array.png](uart-read-byte-array.png)
+![uart-read-byte-array.png](vi-ref/uart-read-byte-array.png)
 
 ## Inputs
 

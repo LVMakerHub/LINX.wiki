@@ -5,7 +5,7 @@
  
 Read the temperature value from a thermistor.
 
-![thermistor.png](thermistor.png)
+![thermistor.png](vi-ref/thermistor.png)
 
 ## Inputs
 

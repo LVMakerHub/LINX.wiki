@@ -15,7 +15,7 @@ SPI is full duplex, therefore the write and read operations take place simultane
 
 <b>CS Logic Level</b> specifies the polarity of the chip select output.  Active low is most common and results in CS starting in the idle/high state and data being trasnmitted after CS is driven to the active/low state.
 
-![spi-write-read-1-frame.png](spi-write-read-1-frame.png)
+![spi-write-read-1-frame.png](vi-ref/spi-write-read-1-frame.png)
 
 ## Inputs
 

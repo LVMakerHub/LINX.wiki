@@ -5,7 +5,7 @@
  
 Open the I2C master, initialize the ADXL345, set it's resolution and bring it out of sleep mode.
 
-![open.png](open.png)
+![open.png](vi-ref/adxl345/open.png)
 
 ## Inputs
 

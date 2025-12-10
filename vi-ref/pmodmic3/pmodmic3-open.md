@@ -5,7 +5,7 @@
  
 Open the SPI channel and initialize the PmodMIC3.
 
-![open.png](open.png)
+![open.png](vi-ref/pmodmic3/open.png)
 
 ## Inputs
 

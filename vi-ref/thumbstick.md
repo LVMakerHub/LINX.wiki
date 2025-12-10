@@ -5,7 +5,7 @@
  
 Read the thumbstick position using two AI channels and thumbstick button using one DI channel.
 
-![thumbstick.png](thumbstick.png)
+![thumbstick.png](vi-ref/thumbstick.png)
 
 ## Inputs
 

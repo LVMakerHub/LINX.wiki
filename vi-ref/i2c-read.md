@@ -5,7 +5,7 @@
  
 Read the specified number of bytes from the I2C slave on the specified channel.
 
-![i2c-read.png](i2c-read.png)
+![i2c-read.png](vi-ref/i2c-read.png)
 
 ## Inputs
 

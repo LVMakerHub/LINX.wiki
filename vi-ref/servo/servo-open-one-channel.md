@@ -5,7 +5,7 @@
  
 Open the specified servo channel.
 
-![servo-open-one-channel.png](servo-open-one-channel.png)
+![servo-open-one-channel.png](vi-ref/servo/servo-open-one-channel.png)
 
 ## Inputs
 

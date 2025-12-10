@@ -5,7 +5,7 @@
  
 Read all data from the PmodGPS.  This function returns Time, Date, Status, Fix Type, Satellites in View, Latitude (deg), Longitude (deg), Elevation (m), Ground Speed (km/hr), Ground Speed (knots), and Course over ground (deg).
 
-![read.png](read.png)
+![read.png](vi-ref/pmodgps/read.png)
 
 ## Inputs
 

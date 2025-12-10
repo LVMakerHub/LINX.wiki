@@ -5,7 +5,7 @@
  
 
 
-![2d-bool-array-to-image-data-helper.png](2d-bool-array-to-image-data-helper.png)
+![2d-bool-array-to-image-data-helper.png](vi-ref/ssd1306/2d-bool-array-to-image-data-helper.png)
 
 ## Inputs
 

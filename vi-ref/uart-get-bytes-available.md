@@ -5,7 +5,7 @@
  
 Get the number of bytes available in the LINX device's UART receive buffer specified by UART Channel.
 
-![uart-get-bytes-available.png](uart-get-bytes-available.png)
+![uart-get-bytes-available.png](vi-ref/uart-get-bytes-available.png)
 
 ## Inputs
 

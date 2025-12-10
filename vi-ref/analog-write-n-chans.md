@@ -5,7 +5,7 @@
  
 Write value(s) to the specified analog output channel(s).
 
-![analog-write-n-chans.png](analog-write-n-chans.png)
+![analog-write-n-chans.png](vi-ref/analog-write-n-chans.png)
 
 ## Inputs
 

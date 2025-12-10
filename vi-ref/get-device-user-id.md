@@ -5,7 +5,7 @@
  
 Get the numeric user ID of the LINX device.  This is a user configurable value and defaults to 0 when it has not been set.
 
-![get-device-user-id.png](get-device-user-id.png)
+![get-device-user-id.png](vi-ref/get-device-user-id.png)
 
 ## Inputs
 

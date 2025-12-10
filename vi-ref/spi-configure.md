@@ -17,7 +17,7 @@ Mode 1 - Clock idle low; data sampled on faling edge.
 Mode 2 - Clock idle high; data sampled on faling edge.  
 Mode 3 - Clock idle high; data sampled on rising edge.  
 
-![spi-configure.png](spi-configure.png)
+![spi-configure.png](vi-ref/spi-configure.png)
 
 ## Inputs
 

@@ -5,7 +5,7 @@
  
 Close the MPU60X0 and optionally close the I2C master.
 
-![close.png](close.png)
+![close.png](vi-ref/mpu60x0/close.png)
 
 ## Inputs
 

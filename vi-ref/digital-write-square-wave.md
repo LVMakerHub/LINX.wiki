@@ -10,7 +10,7 @@ Use a duration of 0 to generate output indefinatly.
 Use a frequency of 0 to stop generating output.
 
 
-![digital-write-square-wave.png](digital-write-square-wave.png)
+![digital-write-square-wave.png](vi-ref/digital-write-square-wave.png)
 
 ## Inputs
 

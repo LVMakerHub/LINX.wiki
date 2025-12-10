@@ -5,7 +5,7 @@
  
 
 
-![uart-read-string.png](uart-read-string.png)
+![uart-read-string.png](vi-ref/uart-read-string.png)
 
 ## Inputs
 

@@ -5,7 +5,7 @@
  
 Close the I2C channel associated with the PmodTMP3.
 
-![close.png](close.png)
+![close.png](vi-ref/pmodtmp3/close.png)
 
 ## Inputs
 

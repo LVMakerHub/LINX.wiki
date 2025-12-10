@@ -5,7 +5,7 @@
  
 Start a LINX session using the device's local I/O.
 
-![open-local.png](open-local.png)
+![open-local.png](vi-ref/open-local.png)
 
 ## Inputs
 

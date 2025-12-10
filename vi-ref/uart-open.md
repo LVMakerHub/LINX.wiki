@@ -9,7 +9,7 @@ For example on myRIO:
 A/UART maps to LINX UART Channel 0  
 B/UART maps to LINX UART Channel 1
 
-![uart-open.png](uart-open.png)
+![uart-open.png](vi-ref/uart-open.png)
 
 ## Inputs
 

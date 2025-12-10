@@ -5,7 +5,7 @@
  
 Close the specified servo channel.
 
-![servo-close-one-channel.png](servo-close-one-channel.png)
+![servo-close-one-channel.png](vi-ref/servo/servo-close-one-channel.png)
 
 ## Inputs
 

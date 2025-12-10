@@ -5,7 +5,7 @@
  
 Close PmodGYRO and optionally close the I2C channel.
 
-![close.png](close.png)
+![close.png](vi-ref/pmodgyro/close.png)
 
 ## Inputs
 

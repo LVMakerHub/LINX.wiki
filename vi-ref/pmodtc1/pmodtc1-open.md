@@ -5,7 +5,7 @@
  
 Open the specified SPI channel and initialize the PmodTC1.
 
-![open.png](open.png)
+![open.png](vi-ref/pmodtc1/open.png)
 
 ## Inputs
 

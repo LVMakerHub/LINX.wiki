@@ -5,7 +5,7 @@
  
 Set the R, G, B color of a single LED.  If Refresh is true (default) the new color is immediately displayed.  If Refresh is false the new color is stored in memory but the LED is not updated until Refresh is called.
 
-![write-one-led.png](write-one-led.png)
+![write-one-led.png](vi-ref/ws2812/write-one-led.png)
 
 ## Inputs
 

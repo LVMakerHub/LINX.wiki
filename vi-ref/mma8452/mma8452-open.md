@@ -8,7 +8,7 @@ Open the I2C master and initialize the  MMA8452 accelerometer.
 If the LINX device has more than one I2C master the logical first I2C master is channel 0, the next is channel 1, etc.
 
 
-![open.png](open.png)
+![open.png](vi-ref/mma8452/open.png)
 
 ## Inputs
 

@@ -5,7 +5,7 @@
  
 Set the SSD1306 COM scan direction.
 
-![set-com-output-scan-direction.png](set-com-output-scan-direction.png)
+![set-com-output-scan-direction.png](vi-ref/ssd1306/set-com-output-scan-direction.png)
 
 ## Inputs
 

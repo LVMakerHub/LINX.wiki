@@ -5,7 +5,7 @@
  
 
 
-![read.png](read.png)
+![read.png](vi-ref/mma8452/read.png)
 
 ## Inputs
 

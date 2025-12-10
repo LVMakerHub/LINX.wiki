@@ -5,7 +5,7 @@
  
 Set the color of a RGB LED using 3 PWM channels.
 
-![rgb-led.png](rgb-led.png)
+![rgb-led.png](vi-ref/rgb-led.png)
 
 ## Inputs
 

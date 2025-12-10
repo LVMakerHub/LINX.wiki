@@ -5,7 +5,7 @@
  
 Transmit an ASCII string on the specified UART channel.
 
-![uart-write-string.png](uart-write-string.png)
+![uart-write-string.png](vi-ref/uart-write-string.png)
 
 ## Inputs
 

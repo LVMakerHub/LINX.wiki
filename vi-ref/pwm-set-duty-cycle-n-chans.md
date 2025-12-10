@@ -7,7 +7,7 @@ Set the duty cycle of the specified PWM channels.
 
 A duty cycle of 0 coresponds to 0% on and a duty cycle of 255 coresponds to 100% on.
 
-![pwm-set-duty-cycle-n-chans.png](pwm-set-duty-cycle-n-chans.png)
+![pwm-set-duty-cycle-n-chans.png](vi-ref/pwm-set-duty-cycle-n-chans.png)
 
 ## Inputs
 

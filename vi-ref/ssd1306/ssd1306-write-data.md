@@ -5,7 +5,7 @@
  
 Write display data to the SSD1306's graphic memory.
 
-![write-data.png](write-data.png)
+![write-data.png](vi-ref/ssd1306/write-data.png)
 
 ## Inputs
 

@@ -5,7 +5,7 @@
  
 Close UART channel associated with the PmodGPS.
 
-![close.png](close.png)
+![close.png](vi-ref/pmodgps/close.png)
 
 ## Inputs
 

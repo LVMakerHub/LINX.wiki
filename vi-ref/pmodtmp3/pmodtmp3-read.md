@@ -5,7 +5,7 @@
  
 Read temperature data in C from the PmodTMP3.
 
-![read.png](read.png)
+![read.png](vi-ref/pmodtmp3/read.png)
 
 ## Inputs
 

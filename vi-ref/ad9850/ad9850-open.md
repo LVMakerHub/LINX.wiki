@@ -5,7 +5,7 @@
  
 Open the specified SPI channel and initialize the AD9850.
 
-![open.png](open.png)
+![open.png](vi-ref/ad9850/open.png)
 
 ## Inputs
 

@@ -5,7 +5,7 @@
  
 Set the address of the SSD1306's page pointer.s
 
-![set-page.png](set-page.png)
+![set-page.png](vi-ref/ssd1306/set-page.png)
 
 ## Inputs
 

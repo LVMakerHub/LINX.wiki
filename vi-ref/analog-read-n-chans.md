@@ -5,7 +5,7 @@
  
 Read the values of the specified analog input channels.
 
-![analog-read-n-chans.png](analog-read-n-chans.png)
+![analog-read-n-chans.png](vi-ref/analog-read-n-chans.png)
 
 ## Inputs
 

@@ -5,7 +5,7 @@
  
 Generate an error if the specified peripheral channel does not exist on the LINX device.
 
-![check-channel.png](check-channel.png)
+![check-channel.png](vi-ref/check-channel.png)
 
 ## Inputs
 

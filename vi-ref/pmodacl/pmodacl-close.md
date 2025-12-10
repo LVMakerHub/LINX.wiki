@@ -5,7 +5,7 @@
  
 Close the PmodACL.
 
-![close.png](close.png)
+![close.png](vi-ref/pmodacl/close.png)
 
 ## Inputs
 

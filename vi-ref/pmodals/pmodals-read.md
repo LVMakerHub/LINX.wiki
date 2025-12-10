@@ -5,7 +5,7 @@
  
 Read the arbitrary light intensity from the PmodALS (0-100).
 
-![read.png](read.png)
+![read.png](vi-ref/pmodals/read.png)
 
 ## Inputs
 

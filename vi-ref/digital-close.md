@@ -5,7 +5,7 @@
  
 Close the specified digital IO channels.
 
-![digital-close.png](digital-close.png)
+![digital-close.png](vi-ref/digital-close.png)
 
 ## Inputs
 

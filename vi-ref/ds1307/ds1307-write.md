@@ -5,7 +5,7 @@
  
 Set the time on the DS1307.
 
-![write.png](write.png)
+![write.png](vi-ref/ds1307/write.png)
 
 ## Inputs
 

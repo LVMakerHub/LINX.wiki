@@ -5,7 +5,7 @@
  
 Sets the state of the LEDs on the PmodJSTK and reads X and Y axis data and button values.
 
-![read.png](read.png)
+![read.png](vi-ref/pmodjstk/read.png)
 
 ## Inputs
 

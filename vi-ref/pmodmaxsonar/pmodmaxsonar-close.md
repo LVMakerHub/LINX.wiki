@@ -5,7 +5,7 @@
  
 Close UART channel associated with the PmodMAXSONAR.
 
-![close.png](close.png)
+![close.png](vi-ref/pmodmaxsonar/close.png)
 
 ## Inputs
 

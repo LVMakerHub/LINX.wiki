@@ -5,7 +5,7 @@
  
 Read X, Y and Z axis data from the PmodCMPS and return values as Gauss.
 
-![read.png](read.png)
+![read.png](vi-ref/pmodcmps/read.png)
 
 ## Inputs
 

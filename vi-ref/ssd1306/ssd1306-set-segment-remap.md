@@ -5,7 +5,7 @@
  
 Configure the SSD1306's segment remapping.
 
-![set-segment-remap.png](set-segment-remap.png)
+![set-segment-remap.png](vi-ref/ssd1306/set-segment-remap.png)
 
 ## Inputs
 

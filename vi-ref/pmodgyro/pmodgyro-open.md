@@ -5,7 +5,7 @@
  
 Open the specified I2C channel and initalize the PmodGYRO by powering it on and configuring it's resolution.
 
-![open.png](open.png)
+![open.png](vi-ref/pmodgyro/open.png)
 
 ## Inputs
 

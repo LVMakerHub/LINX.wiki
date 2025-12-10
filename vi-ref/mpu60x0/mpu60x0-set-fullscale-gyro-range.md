@@ -5,7 +5,7 @@
  
 
 
-![set-fullscale-gyro-range.png](set-fullscale-gyro-range.png)
+![set-fullscale-gyro-range.png](vi-ref/mpu60x0/set-fullscale-gyro-range.png)
 
 ## Inputs
 

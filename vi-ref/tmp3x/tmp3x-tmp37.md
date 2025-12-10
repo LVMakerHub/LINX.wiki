@@ -5,7 +5,7 @@
  
 Read temperature from TMP37
 
-![tmp37.png](tmp37.png)
+![tmp37.png](vi-ref/tmp3x/tmp37.png)
 
 ## Inputs
 

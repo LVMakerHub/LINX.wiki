@@ -5,7 +5,7 @@
  
 Set the R, G, B color of N LEDs starting at the user specififed LED index. If Refresh is true (default) the new colors are immediatly displayed.  If Refresh is false the new colors are stored in memory but the LEDs are not updated until Refresh is called.
 
-![write-n-leds.png](write-n-leds.png)
+![write-n-leds.png](vi-ref/ws2812/write-n-leds.png)
 
 ## Inputs
 

@@ -5,7 +5,7 @@
  
 Read X, Y and Z axis rotation data from the PmodGYRO in degrees per second (dps).
 
-![read.png](read.png)
+![read.png](vi-ref/pmodgyro/read.png)
 
 ## Inputs
 

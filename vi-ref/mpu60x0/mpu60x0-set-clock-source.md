@@ -15,7 +15,7 @@ Sets MPU60x0 clock source.
 7  -  Stops the clock and keeps the timing generator in reset  
 
 
-![set-clock-source.png](set-clock-source.png)
+![set-clock-source.png](vi-ref/mpu60x0/set-clock-source.png)
 
 ## Inputs
 

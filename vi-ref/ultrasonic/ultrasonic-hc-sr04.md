@@ -5,7 +5,7 @@
  
 Read distance using the HC-SR04 ultrasonic distance sensor.
 
-![hc-sr04.png](hc-sr04.png)
+![hc-sr04.png](vi-ref/ultrasonic/hc-sr04.png)
 
 ## Inputs
 

@@ -5,7 +5,7 @@
  
 Read X, Y and Z axis of acceleration data (in g's) from the MMA8451.
 
-![read.png](read.png)
+![read.png](vi-ref/mma8451/read.png)
 
 ## Inputs
 

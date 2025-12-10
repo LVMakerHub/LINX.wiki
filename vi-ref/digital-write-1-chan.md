@@ -5,7 +5,7 @@
  
 Write a value to the specified digital output channel. 
 
-![digital-write-1-chan.png](digital-write-1-chan.png)
+![digital-write-1-chan.png](vi-ref/digital-write-1-chan.png)
 
 ## Inputs
 

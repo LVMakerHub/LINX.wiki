@@ -5,7 +5,7 @@
  
 Read X, Y, and Z axis of acceleration (in g's), X, Y, and Z axis of rotation (degrees per second) and the calibration temperature (C) from the MPU60X0.
 
-![read.png](read.png)
+![read.png](vi-ref/mpu60x0/read.png)
 
 ## Inputs
 

@@ -7,7 +7,7 @@ Opens the specified SPI channel.
 
 If the LINX device has a single SPI master it is channel 0.  If the LINX device has more than one SPI master the logical first SPI master is channel 0, the next is channel 1, etc.
 
-![spi-open.png](spi-open.png)
+![spi-open.png](vi-ref/spi-open.png)
 
 ## Inputs
 

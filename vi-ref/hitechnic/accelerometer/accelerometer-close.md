@@ -5,7 +5,7 @@
  
 Close the HiTechnic Accelerometer and optionally close the I2C master.
 
-![close.png](close.png)
+![close.png](vi-ref/hitechnic/accelerometer/close.png)
 
 ## Inputs
 

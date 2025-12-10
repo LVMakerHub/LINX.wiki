@@ -5,7 +5,7 @@
  
 
 
-![channels-fgv.png](channels-fgv.png)
+![channels-fgv.png](vi-ref/ssd1306/channels-fgv.png)
 
 ## Inputs
 

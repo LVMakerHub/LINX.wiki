@@ -5,7 +5,7 @@
  
 Close the specified UART channel.
 
-![uart-close.png](uart-close.png)
+![uart-close.png](vi-ref/uart-close.png)
 
 ## Inputs
 

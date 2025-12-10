@@ -5,7 +5,7 @@
  
 Open the specified UART channel and initialize the PmodBT2.
 
-![open.png](open.png)
+![open.png](vi-ref/pmodbt2/open.png)
 
 ## Inputs
 

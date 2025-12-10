@@ -5,7 +5,7 @@
  
 Read the values of the specified digital input channels.
 
-![digital-read-n-chans.png](digital-read-n-chans.png)
+![digital-read-n-chans.png](vi-ref/digital-read-n-chans.png)
 
 ## Inputs
 

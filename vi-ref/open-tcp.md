@@ -5,7 +5,7 @@
  
 Open a TCP connection to a remote LINX device.
 
-![open-tcp.png](open-tcp.png)
+![open-tcp.png](vi-ref/open-tcp.png)
 
 ## Inputs
 

@@ -5,7 +5,7 @@
  
 Close the PmodCMPS and optionally close the I2C master.
 
-![close.png](close.png)
+![close.png](vi-ref/pmodcmps/close.png)
 
 ## Inputs
 

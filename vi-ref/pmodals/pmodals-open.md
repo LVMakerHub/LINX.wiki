@@ -5,7 +5,7 @@
  
 Open the specified SPI master and initalize the PmodALS.
 
-![open.png](open.png)
+![open.png](vi-ref/pmodals/open.png)
 
 ## Inputs
 

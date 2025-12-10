@@ -5,7 +5,7 @@
  
 Write data bytes to the I2C slave device identified by I2C Slave Address on the specified  I2C channel.
 
-![i2c-write.png](i2c-write.png)
+![i2c-write.png](vi-ref/i2c-write.png)
 
 ## Inputs
 

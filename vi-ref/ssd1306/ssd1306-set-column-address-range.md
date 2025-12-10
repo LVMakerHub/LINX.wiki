@@ -7,7 +7,7 @@ Set the column address range of the SSD1306.
 
 When the column address pointer finishes accessing the Column End Address it is reset back to the Column Start Address.
 
-![set-column-address-range.png](set-column-address-range.png)
+![set-column-address-range.png](vi-ref/ssd1306/set-column-address-range.png)
 
 ## Inputs
 

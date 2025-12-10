@@ -5,7 +5,7 @@
  
 Open the specified UART channel and initialize the PmodGPS.
 
-![open.png](open.png)
+![open.png](vi-ref/pmodgps/open.png)
 
 ## Inputs
 

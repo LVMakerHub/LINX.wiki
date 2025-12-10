@@ -5,7 +5,7 @@
  
 Open the specified I2C channel and initialize the LTC2631.
 
-![open.png](open.png)
+![open.png](vi-ref/ltc2631/open.png)
 
 ## Inputs
 

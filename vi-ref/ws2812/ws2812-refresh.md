@@ -5,7 +5,7 @@
  
 Refresh the WS2812 light chain.
 
-![refresh.png](refresh.png)
+![refresh.png](vi-ref/ws2812/refresh.png)
 
 ## Inputs
 

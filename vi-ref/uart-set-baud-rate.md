@@ -5,7 +5,7 @@
  
 Set the specified UART channel's baud rate.
 
-![uart-set-baud-rate.png](uart-set-baud-rate.png)
+![uart-set-baud-rate.png](vi-ref/uart-set-baud-rate.png)
 
 ## Inputs
 

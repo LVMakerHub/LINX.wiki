@@ -5,7 +5,7 @@
  
 Close the WS2812 controller.  This function will free memory on the device used to store the RGB data.
 
-![close.png](close.png)
+![close.png](vi-ref/ws2812/close.png)
 
 ## Inputs
 

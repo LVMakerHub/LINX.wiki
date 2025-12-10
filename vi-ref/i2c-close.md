@@ -7,7 +7,7 @@ Close the specified I2C channel.  Not all devices support or require this fuctio
 
 If the current device does not support this function it will return a 'Function Not Supported' warning which should be handled by the users code.
 
-![i2c-close.png](i2c-close.png)
+![i2c-close.png](vi-ref/i2c-close.png)
 
 ## Inputs
 
