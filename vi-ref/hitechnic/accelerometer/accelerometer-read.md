@@ -51,9 +51,9 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[close](vi-ref/hitechnic/accelerometer/accelerometer-close) 
+[close](accelerometer-close) 
  
-[open](vi-ref/hitechnic/accelerometer/accelerometer-open) 
+[open](accelerometer-open) 
  
 [VI Reference](vi_start) 
 

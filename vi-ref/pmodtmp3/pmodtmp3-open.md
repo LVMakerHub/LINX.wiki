@@ -64,9 +64,9 @@ Contains error information.  This output provides standard error out functionali
 
 ##  Related Links 
 
-[close](vi-ref/pmodtmp3/pmodtmp3-close) 
+[close](pmodtmp3-close) 
  
-[read](vi-ref/pmodtmp3/pmodtmp3-read) 
+[read](pmodtmp3-read) 
  
 [VI Reference](vi_start) 
 

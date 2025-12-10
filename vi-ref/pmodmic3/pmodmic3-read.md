@@ -63,7 +63,7 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[open](vi-ref/pmodmic3/pmodmic3-open) 
+[open](pmodmic3-open) 
  
 [VI Reference](vi_start) 
 

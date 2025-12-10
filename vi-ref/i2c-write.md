@@ -72,11 +72,11 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[i2c-close](vi-ref/i2c-close) 
+[i2c-close](i2c-close) 
  
-[i2c-open](vi-ref/i2c-open) 
+[i2c-open](i2c-open) 
  
-[i2c-read](vi-ref/i2c-read) 
+[i2c-read](i2c-read) 
  
 [VI Reference](vi_start) 
 

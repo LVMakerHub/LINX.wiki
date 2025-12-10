@@ -63,9 +63,9 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[close](vi-ref/gyro/gyro-close) 
+[close](gyro-close) 
  
-[read](vi-ref/gyro/gyro-read) 
+[read](gyro-read) 
  
 [VI Reference](vi_start) 
 

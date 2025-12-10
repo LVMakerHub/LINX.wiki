@@ -45,9 +45,9 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[read](vi-ref/ds1307/ds1307-read) 
+[read](ds1307-read) 
  
-[write](vi-ref/ds1307/ds1307-write) 
+[write](ds1307-write) 
  
 [VI Reference](vi_start) 
 

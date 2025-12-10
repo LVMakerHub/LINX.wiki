@@ -45,9 +45,9 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[close](vi-ref/pmodcmps/pmodcmps-close) 
+[close](pmodcmps-close) 
  
-[read](vi-ref/pmodcmps/pmodcmps-read) 
+[read](pmodcmps-read) 
  
 [VI Reference](vi_start) 
 

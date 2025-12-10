@@ -57,7 +57,7 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[open](vi-ref/pmodals/pmodals-open) 
+[open](pmodals-open) 
  
 [VI Reference](vi_start) 
 

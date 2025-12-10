@@ -39,13 +39,13 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[close](vi-ref/ws2812/ws2812-close) 
+[close](ws2812-close) 
  
-[open](vi-ref/ws2812/ws2812-open) 
+[open](ws2812-open) 
  
-[write-n-leds](vi-ref/ws2812/ws2812-write-n-leds) 
+[write-n-leds](ws2812-write-n-leds) 
  
-[write-one-led](vi-ref/ws2812/ws2812-write-one-led) 
+[write-one-led](ws2812-write-one-led) 
  
 [VI Reference](vi_start) 
 

@@ -57,9 +57,9 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[open](vi-ref/mma8452/mma8452-open) 
+[open](mma8452-open) 
  
-[read](vi-ref/mma8452/mma8452-read) 
+[read](mma8452-read) 
  
 [VI Reference](vi_start) 
 

@@ -76,9 +76,9 @@ Contains error information.  This output provides standard error out functionali
 
 ##  Related Links 
 
-[close](vi-ref/pmodbt2/pmodbt2-close) 
+[close](pmodbt2-close) 
  
-[open](vi-ref/pmodbt2/pmodbt2-open) 
+[open](pmodbt2-open) 
  
 [VI Reference](vi_start) 
 

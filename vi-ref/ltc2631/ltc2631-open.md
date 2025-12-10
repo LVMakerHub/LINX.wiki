@@ -45,7 +45,7 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[write](vi-ref/ltc2631/ltc2631-write) 
+[write](ltc2631-write) 
  
 [VI Reference](vi_start) 
 

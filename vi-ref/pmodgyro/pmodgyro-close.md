@@ -57,9 +57,9 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[open](vi-ref/pmodgyro/pmodgyro-open) 
+[open](pmodgyro-open) 
  
-[read](vi-ref/pmodgyro/pmodgyro-read) 
+[read](pmodgyro-read) 
  
 [VI Reference](vi_start) 
 

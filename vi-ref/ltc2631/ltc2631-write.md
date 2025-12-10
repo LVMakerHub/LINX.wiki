@@ -73,7 +73,7 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[open](vi-ref/ltc2631/ltc2631-open) 
+[open](ltc2631-open) 
  
 [VI Reference](vi_start) 
 

@@ -61,11 +61,11 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[close](vi-ref/mma8451/mma8451-close) 
+[close](mma8451-close) 
  
-[read](vi-ref/mma8451/mma8451-read) 
+[read](mma8451-read) 
  
-[who-am-i](vi-ref/mma8451/mma8451-who-am-i) 
+[who-am-i](mma8451-who-am-i) 
  
 [VI Reference](vi_start) 
 

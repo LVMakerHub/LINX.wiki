@@ -77,11 +77,11 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[spi-configure](vi-ref/spi-configure) 
+[spi-configure](spi-configure) 
  
-[spi-open](vi-ref/spi-open) 
+[spi-open](spi-open) 
  
-[spi-write-read-n-frames](vi-ref/spi-write-read-n-frames) 
+[spi-write-read-n-frames](spi-write-read-n-frames) 
  
 [VI Reference](vi_start) 
 

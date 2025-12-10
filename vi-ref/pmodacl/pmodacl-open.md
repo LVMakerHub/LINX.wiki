@@ -63,9 +63,9 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[close](vi-ref/pmodacl/pmodacl-close) 
+[close](pmodacl-close) 
  
-[read](vi-ref/pmodacl/pmodacl-read) 
+[read](pmodacl-read) 
  
 [VI Reference](vi_start) 
 

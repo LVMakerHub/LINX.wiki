@@ -46,9 +46,9 @@ Contains error information.  This output provides standard error out functionali
 
 ##  Related Links 
 
-[open](vi-ref/pmodgps/pmodgps-open) 
+[open](pmodgps-open) 
  
-[read](vi-ref/pmodgps/pmodgps-read) 
+[read](pmodgps-read) 
  
 [VI Reference](vi_start) 
 

@@ -53,7 +53,7 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[pwm-set-duty-cycle-n-chans](vi-ref/pwm-set-duty-cycle-n-chans) 
+[pwm-set-duty-cycle-n-chans](pwm-set-duty-cycle-n-chans) 
  
 [VI Reference](vi_start) 
 

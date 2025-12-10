@@ -63,7 +63,7 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[open](vi-ref/tcn75a/tcn75a-open) 
+[open](tcn75a-open) 
  
 [VI Reference](vi_start) 
 

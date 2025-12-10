@@ -81,7 +81,7 @@ Button values
 
 ##  Related Links 
 
-[open](vi-ref/pmodjstk/pmodjstk-open) 
+[open](pmodjstk-open) 
  
 [VI Reference](vi_start) 
 

@@ -52,9 +52,9 @@ Contains error information.  This output provides standard error out functionali
 
 ##  Related Links 
 
-[close](vi-ref/pmodmaxsonar/pmodmaxsonar-close) 
+[close](pmodmaxsonar-close) 
  
-[open](vi-ref/pmodmaxsonar/pmodmaxsonar-open) 
+[open](pmodmaxsonar-open) 
  
 [VI Reference](vi_start) 
 

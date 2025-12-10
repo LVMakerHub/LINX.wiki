@@ -57,9 +57,9 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[open](vi-ref/adxl345/adxl345-open) 
+[open](adxl345-open) 
  
-[read](vi-ref/adxl345/adxl345-read) 
+[read](adxl345-read) 
  
 [VI Reference](vi_start) 
 

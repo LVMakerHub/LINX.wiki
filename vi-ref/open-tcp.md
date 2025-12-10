@@ -45,9 +45,9 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[open-local](vi-ref/open-local) 
+[open-local](open-local) 
  
-[open-serial](vi-ref/open-serial) 
+[open-serial](open-serial) 
  
 [VI Reference](vi_start) 
 

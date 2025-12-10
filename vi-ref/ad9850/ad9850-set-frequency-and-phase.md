@@ -69,7 +69,7 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[open](vi-ref/ad9850/ad9850-open) 
+[open](ad9850-open) 
  
 [VI Reference](vi_start) 
 

@@ -46,9 +46,9 @@ Contains error information.  This output provides standard error out functionali
 
 ##  Related Links 
 
-[open](vi-ref/pmodmaxsonar/pmodmaxsonar-open) 
+[open](pmodmaxsonar-open) 
  
-[read](vi-ref/pmodmaxsonar/pmodmaxsonar-read) 
+[read](pmodmaxsonar-read) 
  
 [VI Reference](vi_start) 
 

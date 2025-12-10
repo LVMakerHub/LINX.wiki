@@ -61,19 +61,19 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[uart-close](vi-ref/uart-close) 
+[uart-close](uart-close) 
  
-[uart-get-bytes-available](vi-ref/uart-get-bytes-available) 
+[uart-get-bytes-available](uart-get-bytes-available) 
  
-[uart-read-byte-array](vi-ref/uart-read-byte-array) 
+[uart-read-byte-array](uart-read-byte-array) 
  
-[uart-read-string](vi-ref/uart-read-string) 
+[uart-read-string](uart-read-string) 
  
-[uart-set-baud-rate](vi-ref/uart-set-baud-rate) 
+[uart-set-baud-rate](uart-set-baud-rate) 
  
-[uart-write-byte-array](vi-ref/uart-write-byte-array) 
+[uart-write-byte-array](uart-write-byte-array) 
  
-[uart-write-string](vi-ref/uart-write-string) 
+[uart-write-string](uart-write-string) 
  
 [VI Reference](vi_start) 
 

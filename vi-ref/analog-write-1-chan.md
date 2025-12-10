@@ -57,13 +57,13 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[analog-read-1-chan](vi-ref/analog-read-1-chan) 
+[analog-read-1-chan](analog-read-1-chan) 
  
-[analog-read-n-chans](vi-ref/analog-read-n-chans) 
+[analog-read-n-chans](analog-read-n-chans) 
  
-[analog-set-reference-voltage](vi-ref/analog-set-reference-voltage) 
+[analog-set-reference-voltage](analog-set-reference-voltage) 
  
-[analog-write-n-chans](vi-ref/analog-write-n-chans) 
+[analog-write-n-chans](analog-write-n-chans) 
  
 [VI Reference](vi_start) 
 

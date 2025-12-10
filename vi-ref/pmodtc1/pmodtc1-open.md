@@ -45,7 +45,7 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[read](vi-ref/pmodtc1/pmodtc1-read) 
+[read](pmodtc1-read) 
  
 [VI Reference](vi_start) 
 

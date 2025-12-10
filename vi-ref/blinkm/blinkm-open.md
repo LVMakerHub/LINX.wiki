@@ -51,7 +51,7 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[go-to-rgb-color-now](vi-ref/blinkm/blinkm-go-to-rgb-color-now) 
+[go-to-rgb-color-now](blinkm-go-to-rgb-color-now) 
  
 [VI Reference](vi_start) 
 

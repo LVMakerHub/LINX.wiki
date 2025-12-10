@@ -45,15 +45,15 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[servo-close-n-channels](vi-ref/servo/servo-close-n-channels) 
+[servo-close-n-channels](servo-close-n-channels) 
  
-[servo-close-one-channel](vi-ref/servo/servo-close-one-channel) 
+[servo-close-one-channel](servo-close-one-channel) 
  
-[servo-open-n-channels](vi-ref/servo/servo-open-n-channels) 
+[servo-open-n-channels](servo-open-n-channels) 
  
-[servo-set-pulse-width-n-channels](vi-ref/servo/servo-set-pulse-width-n-channels) 
+[servo-set-pulse-width-n-channels](servo-set-pulse-width-n-channels) 
  
-[servo-set-pulse-width-one-channel](vi-ref/servo/servo-set-pulse-width-one-channel) 
+[servo-set-pulse-width-one-channel](servo-set-pulse-width-one-channel) 
  
 [VI Reference](vi_start) 
 

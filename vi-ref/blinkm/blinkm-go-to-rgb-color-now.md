@@ -57,7 +57,7 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[open](vi-ref/blinkm/blinkm-open) 
+[open](blinkm-open) 
  
 [VI Reference](vi_start) 
 

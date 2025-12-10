@@ -57,7 +57,7 @@ Contains error information. This output provides standard error out functionalit
 
 ##  Related Links 
 
-[read](vi-ref/tcn75a/tcn75a-read) 
+[read](tcn75a-read) 
  
 [VI Reference](vi_start) 
 
