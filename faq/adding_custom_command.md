@@ -117,4 +117,4 @@ This tutorial describes the process for adding a custom command to a LINX device
 
 [Custom Command Example: PmodCLP](custom_command_example)
 
-[LINX Main Page](Main)
+[LINX Wiki](Home)

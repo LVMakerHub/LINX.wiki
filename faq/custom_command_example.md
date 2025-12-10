@@ -238,4 +238,4 @@ This tutorial provides an example for adding a custom command to a LINX device. 
 
 * * *
 
-[LINX Main Page](Main)
+[LINX Wiki](Home)

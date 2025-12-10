@@ -275,7 +275,7 @@ If the problem persists:
 
 
 
-[LINX Main Page](Main)
+[LINX Wiki](Home)
 
 
 [LINX Tutorials](tutorials-overview)
