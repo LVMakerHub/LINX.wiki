@@ -19,5 +19,5 @@ NonVolatileRead(int address);
 void
 ##  Related Links 
 
-  * [Firmware Reference](start.md)
+  * [Firmware Reference](firmware_start)
 

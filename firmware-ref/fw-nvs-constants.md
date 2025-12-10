@@ -47,4 +47,4 @@ Constants defined in `LinxDevice.h` for use with non-volatile storage functions.
 
 ## Related Links
 
-[Firmware Reference](start.md)
+[Firmware Reference](firmware_start)

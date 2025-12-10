@@ -12,14 +12,14 @@ Ws2812Refresh();
 
 ## Returns
 
-int [status](status.md)
+int [status](fw-status)
 ##  Related Links 
 
-  * [Ws2812Open()](ws2812open.md)
-  * [Ws2812WriteOnePixel()](ws2812writeonepixel.md)
-  * [Ws2812WriteNPixels()](ws2812writenpixels.md)
-  * [Ws2812Refresh()](ws2812refresh.md)
-  * [Ws2812Close()](ws2812close.md)
+  * [Ws2812Open()](fw-ws2812open)
+  * [Ws2812WriteOnePixel()](fw-ws2812writeonepixel)
+  * [Ws2812WriteNPixels()](fw-ws2812writenpixels)
+  * [Ws2812Refresh()](fw-ws2812refresh)
+  * [Ws2812Close()](fw-ws2812close)
 
-  * [Firmware Reference](start.md)
+  * [Firmware Reference](firmware_start)
 

@@ -15,5 +15,5 @@ unsigned long GetSeconds();
 unisgned long counter value from a second timer.
 ##  Related Links 
  
-  * [Firmware Reference](start.md)
+  * [Firmware Reference](firmware_start)
 

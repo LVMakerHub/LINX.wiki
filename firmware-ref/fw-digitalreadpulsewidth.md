@@ -41,13 +41,13 @@ DigitalReadPulseWidth(unsigned char stimChan, unsigned char stimType, unsigned c
 
 ## Returns
 
-int [status](status.md)
+int [status](fw-status)
 ##  Related Links 
 
-  * [DigitalRead()](digitalread.md)
-  * [DigitalReadPulseWidth()](digitalreadpulsewidth.md)
-  * [DigitalWrite()](digitalwrite.md)
-  * [DigitalWriteSquareWave()](digitalwritesquarewave.md)
+  * [DigitalRead()](fw-digitalread)
+  * [DigitalReadPulseWidth()](fw-digitalreadpulsewidth)
+  * [DigitalWrite()](fw-digitalwrite)
+  * [DigitalWriteSquareWave()](fw-digitalwritesquarewave)
 
-  * [Firmware Reference](start.md)
+  * [Firmware Reference](firmware_start)
 

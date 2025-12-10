@@ -11,4 +11,4 @@ Constants defined in `LinxDevice.h` used to set bit order.
 
 ## Related Links
 
-[Firmware Reference](start.md)
+[Firmware Reference](firmware_start)

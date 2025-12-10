@@ -24,11 +24,11 @@ analogRead(unsigned char numChans, unsigned char* channels, unsigned char* value
 
 ## Returns
 
-int [status](status.md).
+int [status](fw-status).
 ##  Related Links 
 
-  * [AnalogRead()](analogread.md)
-  * [AnalogSetRef()](analogsetref.md)
+  * [AnalogRead()](fw-analogread)
+  * [AnalogSetRef()](fw-analogsetref)
 
-  * [Firmware Reference](start.md)
+  * [Firmware Reference](firmware_start)
 

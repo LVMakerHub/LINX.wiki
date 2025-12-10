@@ -19,5 +19,5 @@ EnableDebug(unsigned char channel);
 void
 ##  Related Links 
 
-  * [Firmware Reference](start.md)
+  * [Firmware Reference](firmware_start)
 

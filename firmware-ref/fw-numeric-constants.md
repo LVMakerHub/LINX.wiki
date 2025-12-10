@@ -20,4 +20,4 @@ Constants defined in `LinxDevice.h` to format numeric types.
 
 ## Related Links
 
-[Firmware Reference](start.md)
+[Firmware Reference](firmware_start)

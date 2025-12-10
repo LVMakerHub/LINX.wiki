@@ -24,15 +24,15 @@ UartSetBaudRate(unsigned char channel, unsigned long baudRate, unsigned long* ac
 
 ## Returns
 
-int [status](status.md)
+int [status](fw-status)
 ##  Related Links 
 
-  * [UartOpen()](uartopen.md)
-  * [UartSetBaudRate()](uartsetbaudrate.md)
-  * [UartGetBytesAvailable()](uartgetbytesavailable.md)
-  * [UartRead()](uartread.md)
-  * [UartWrite()](uartwrite.md)
-  * [UartClose()](uartclose.md)
+  * [UartOpen()](fw-uartopen)
+  * [UartSetBaudRate()](fw-uartsetbaudrate)
+  * [UartGetBytesAvailable()](fw-uartgetbytesavailable)
+  * [UartRead()](fw-uartread)
+  * [UartWrite()](fw-uartwrite)
+  * [UartClose()](fw-uartclose)
 
-  * [Firmware Reference](start.md)
+  * [Firmware Reference](firmware_start)
 

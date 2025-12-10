@@ -24,10 +24,10 @@ PwmSetDutyCycle(unsigned char numChans, unsigned char* channels, unsigned char* 
 
 ## Returns
 
-int [status](status.md)
+int [status](fw-status)
 ##  Related Links 
 
-  * [PwmSetDutyCycle()](pwmsetdutycycle.md)
+  * [PwmSetDutyCycle()](fw-pwmsetdutycycle)
 
-  * [Firmware Reference](start.md)
+  * [Firmware Reference](firmware_start)
 

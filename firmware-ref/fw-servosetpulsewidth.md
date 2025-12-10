@@ -24,12 +24,12 @@ ServoSetPulseWidth(unsigned char numChans, unsigned char* channels, unsigned sho
 
 ## Returns
 
-int [status](status.md)
+int [status](fw-status)
 ##  Related Links 
 
-  * [ServoOpen()](servoopen.md)
-  * [ServoSetPulseWidth()](servosetpulsewidth.md)
-  * [ServoClose()](servoclose.md)
+  * [ServoOpen()](fw-servoopen)
+  * [ServoSetPulseWidth()](fw-servosetpulsewidth)
+  * [ServoClose()](fw-servoclose)
 
-  * [Firmware Reference](start.md)
+  * [Firmware Reference](firmware_start)
 

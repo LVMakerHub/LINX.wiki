@@ -42,14 +42,14 @@ SpiWriteRead(unsigned char channel, unsigned char frameSize, unsigned char numFr
 
 ## Returns
 
-int [status](status.md)
+int [status](fw-status)
 ##  Related Links 
 
-  * [SpiOpenMaster()](spiopenmaster.md)
-  * [SpiSetBitOrder()](spisetbitorder.md)
-  * [SpiSetMode()](spisetmode.md)
-  * [SpiSetSpeed()](spisetspeed.md)
-  * [SpiWriteRead()](spiwriteread.md)
+  * [SpiOpenMaster()](fw-spiopenmaster)
+  * [SpiSetBitOrder()](fw-spisetbitorder)
+  * [SpiSetMode()](fw-spisetmode)
+  * [SpiSetSpeed()](fw-spisetspeed)
+  * [SpiWriteRead()](fw-spiwriteread)
 
-  * [Firmware Reference](start.md)
+  * [Firmware Reference](firmware_start)
 

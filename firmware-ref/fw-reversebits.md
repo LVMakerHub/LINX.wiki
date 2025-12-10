@@ -38,5 +38,5 @@ unsigned char a = ReverseBits(0b10110111);
 
 ##  Related Links 
 
-  * [Firmware Reference](start.md)
+  * [Firmware Reference](firmware_start)
 

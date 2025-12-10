@@ -15,5 +15,5 @@ unsigned long GetMilliSeconds();
 unsigned long counter value from a millisecond timer.
 ##  Related Links 
  
-  * [Firmware Reference](start.md)
+  * [Firmware Reference](firmware_start)
 

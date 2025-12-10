@@ -19,5 +19,5 @@ void DelayMs(unsigned long ms);
 void
 ##  Related Links 
 
-  * [Firmware Reference](start.md)
+  * [Firmware Reference](firmware_start)
 

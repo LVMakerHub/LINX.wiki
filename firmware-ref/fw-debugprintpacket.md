@@ -27,5 +27,5 @@ DebugPrintPacket(unsigned char direction, const unsigned char* packetBuffer);
 void
 ##  Related Links 
 
-  * [Firmware Reference](start.md)
+  * [Firmware Reference](firmware_start)
 

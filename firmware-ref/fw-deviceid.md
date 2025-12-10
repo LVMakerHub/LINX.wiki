@@ -6,6 +6,6 @@ See [learn:libraries:linx:supported_devices](learn:libraries:linx:supported_devi
 
 ##  Related Links 
 
-  * [devicefamily](devicefamily.md)
+  * [devicefamily](fw-devicefamily)
   * [learn:libraries:linx:supported_devices](learn:libraries:linx:supported_devices)
-  * [Firmware Reference](start.md)
+  * [Firmware Reference](firmware_start)

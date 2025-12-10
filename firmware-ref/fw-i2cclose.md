@@ -16,14 +16,14 @@ I2cClose(unsigned char channel);
 
 ## Returns
 
-int [status](status.md)
+int [status](fw-status)
 ##  Related Links 
 
-  * [I2cOpenMaster()](i2copenmaster.md)
-  * [I2cSetSpeed()](i2csetspeed.md)
-  * [I2cWrite()](i2cwrite.md)
-  * [I2cRead()](i2cread.md)
-  * [I2cClose()](i2cclose.md)
+  * [I2cOpenMaster()](fw-i2copenmaster)
+  * [I2cSetSpeed()](fw-i2csetspeed)
+  * [I2cWrite()](fw-i2cwrite)
+  * [I2cRead()](fw-i2cread)
+  * [I2cClose()](fw-i2cclose)
 
-  * [Firmware Reference](start.md)
+  * [Firmware Reference](firmware_start)
 

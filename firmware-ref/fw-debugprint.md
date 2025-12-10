@@ -82,5 +82,5 @@ void DebugPrintln(long n, int base);
 void
 ##  Related Links 
 
-  * [Firmware Reference](start.md)
+  * [Firmware Reference](firmware_start)
 

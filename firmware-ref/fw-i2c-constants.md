@@ -21,4 +21,4 @@ Constants defined in `LinxDevice.h` for use with I2C functions.
  
 ## Related Links
 
-[Firmware Reference](start.md)
+[Firmware Reference](firmware_start)

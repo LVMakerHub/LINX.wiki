@@ -23,5 +23,5 @@ NonVolatileWrite(int address, unsigned char data);
 void
 ##  Related Links 
 
-  * [Firmware Reference](start.md)
+  * [Firmware Reference](firmware_start)
 
