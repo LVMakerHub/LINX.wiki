@@ -4,6 +4,8 @@
 
 [FAQ](linx_faq)
 
+[Pinouts](pinout_start)
+
 [VI Reference](vi_start)
 
 [Firmware Reference](firmware_start)
