@@ -98,7 +98,7 @@ When you call the LINX Initialize VI it establishes a connection to the LINX dev
 
 
 
-You can find all of the LINX API VIs [here](api-ref-main). For a complete list of VIs in the LINX toolkit check out the the [LabVIEW MakerHub GitHub Repository](https://github.com/MakerHub/LINX "https://github.com/MakerHub/LINX").
+You can find all of the LINX API VIs [here](vi_start). For a complete list of VIs in the LINX toolkit check out the the [LabVIEW MakerHub GitHub Repository](https://github.com/MakerHub/LINX "https://github.com/MakerHub/LINX").
 
   
   
