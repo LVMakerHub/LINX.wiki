@@ -44,7 +44,7 @@ This document contains a quick brain dump on adding support for a new LINX devic
 *   Update **m\_UartSupportedSpeeds** with the UART buad rate values. These values are directly used with the [Serial.begin()](http://arduino.cc/en/Serial/begin "http://arduino.cc/en/Serial/begin") function for wiring devices.
 *   Update **m\_Servos** with enough '0' (zeros) to match NUM\_DIGITAL\_CHANS. These are null pointers that will be populated when the user initializes a servo.
 *   Update the constructor name to \<DeviceName\>::\<DeviceName\>()
-*   Update the **DeviceFamily** and **DeviceID**. See [supported\_devices](linx_supported_devices.md) for more info and post on the forum if the device in question is not on that list.
+*   Update the **DeviceFamily** and **DeviceID**. See [supported\_devices](linx_supported_devices) for more info and post on the forum if the device in question is not on that list.
 *   Set the LINX API versions. This indicates which features are supported and helps alert the user if their firmware is out of date after updating the host side code.
 *   If the device supports external AI reference values set **AiRefExtMin** to the minimum voltage in micro volts and **AiRefExtMax** to the maximum voltage in micro volts.
 *   Update the destructor name to \<DeviceName\>::\~\<DeviceName\>() (don't forget the **'\~'**).

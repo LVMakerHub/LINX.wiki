@@ -69,7 +69,7 @@ Yes, you can view the LINX source in the [LabVIEW MakerHub GitHub Repository](ht
 
 
 
-[Refer to the document for for more information on the LINX Architecture](linx_internals.md).
+[Refer to the document for for more information on the LINX Architecture](linx_internals).
 
   
   
@@ -98,7 +98,7 @@ When you call the LINX Initialize VI it establishes a connection to the LINX dev
 
 
 
-You can find all of the LINX API VIs [here](../api-ref/main.md). For a complete list of VIs in the LINX toolkit check out the the [LabVIEW MakerHub GitHub Repository](https://github.com/MakerHub/LINX "https://github.com/MakerHub/LINX").
+You can find all of the LINX API VIs [here](api-ref-main). For a complete list of VIs in the LINX toolkit check out the the [LabVIEW MakerHub GitHub Repository](https://github.com/MakerHub/LINX "https://github.com/MakerHub/LINX").
 
   
   
@@ -106,7 +106,7 @@ You can find all of the LINX API VIs [here](../api-ref/main.md). For a complete 
 
 
 
-Yes. You can modify the LINX firmware with custom commands and then add LabVIEW VIs to call those commands. Adding custom commands requires more advanced LabVIEW and C development skills, but LINX was designed with customization in mind, so it is relatively easy once you learn the basics. See [How To Add A Custom Command](adding_custom_command.md) for more information on adding custom commands.
+Yes. You can modify the LINX firmware with custom commands and then add LabVIEW VIs to call those commands. Adding custom commands requires more advanced LabVIEW and C development skills, but LINX was designed with customization in mind, so it is relatively easy once you learn the basics. See [How To Add A Custom Command](adding_custom_command) for more information on adding custom commands.
 
   
   
@@ -122,7 +122,7 @@ Yes. In order to use an Arduino library with LINX you'll have to add a custom co
 
 
 
-Check out [this document](porting_device.md).
+Check out [this document](porting_device).
 
   
   
@@ -160,7 +160,7 @@ Get the latest version here: [LINX LabVIEW Tools Network Page](http://sine.ni.co
 
 
 
-The Target Configuration dialog connects to a BeagleBone Black or Raspberry Pi 2/3 via SSH and then runs a series of commands just as you might do through a SSH terminal. You can see the installation steps that the dialog runs [here](target_manual_install.md).
+The Target Configuration dialog connects to a BeagleBone Black or Raspberry Pi 2/3 via SSH and then runs a series of commands just as you might do through a SSH terminal. You can see the installation steps that the dialog runs [here](target_manual_install).
 
   
   
@@ -204,7 +204,7 @@ To restart the LabVIEW run-time you can right-click the target in the LabVIEW pr
 
 
 
-No, not directly, but you can use LabVIEW Web Services (see [the tutorial](../tutorials/web-services/main.md "https://www.labviewmakerhub.com/doku.php?id=learn:tutorials:libraries:linx:3-0:web-services")) to create a web interface to your LabVIEW application and connect to it through a web browser running on the BBB/RPi.
+No, not directly, but you can use LabVIEW Web Services (see [the tutorial](tutorial-web-services)) to create a web interface to your LabVIEW application and connect to it through a web browser running on the BBB/RPi.
 
   
   
@@ -212,7 +212,7 @@ No, not directly, but you can use LabVIEW Web Services (see [the tutorial](../tu
 
 
 
-Yes, you can use LabVIEW Web Services to do this. See the tutorial [here](../tutorials/web-services/main.md "https://www.labviewmakerhub.com/doku.php?id=learn:tutorials:libraries:linx:3-0:web-services").
+Yes, you can use LabVIEW Web Services to do this. See the tutorial [here](tutorial-web-services).
 
   
   
@@ -252,7 +252,7 @@ There are a number of packages available like packagegroup-core-build-essential 
 
 
 
-Yes, you can using the technique outlined [here](chroot_ssh_trick.md "https://www.labviewmakerhub.com/doku.php?id=learn:libraries:linx:misc:chroot-ssh-trick").
+Yes, you can using the technique outlined [here](chroot_ssh_trick).
 
   
   
@@ -275,7 +275,7 @@ If the problem persists:
 
 
 
-[LINX Main Page](../Main.md)
+[LINX Main Page](Main)
 
 
-[LINX Tutorials](../tutorials/main.md)
+[LINX Tutorials](tutorials-overview)

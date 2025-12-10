@@ -7,12 +7,12 @@ It is recommended to add new functionality in LabVIEW whenever possible rather t
 ## Prerequisites
 
 
-[Getting Started with LINX](../getting-started.md)
+[Getting Started with LINX](getting-started)
 
 ## Hardware
 
 
-Any [LINX Device](linx_supported_devices.md "learn:libraries:linx:devices").
+Any [LINX Device](linx_supported_devices).
 
 ### Software
 
@@ -104,8 +104,8 @@ LINX custom commands allow you to pass a U8 array from LabVIEW to the device whi
 3.  Below are the resulting block diagram and front panel for the given code above.
     
 
-![Adding Custom Command Image 1](adding_custom_command_image1.png)
-![Adding Custom Command Image 2](adding_custom_command_image2.png)
+![Adding Custom Command Image 1](faq/adding_custom_command_image1.png)
+![Adding Custom Command Image 2](faq/adding_custom_command_image2.png)
 
 ### Summary
 
@@ -115,6 +115,6 @@ This tutorial describes the process for adding a custom command to a LINX device
 ### Related Links and Example
 
 
-[Custom Command Example: PmodCLP](custom_command_example.md)
+[Custom Command Example: PmodCLP](custom_command_example)
 
-[LINX Main Page](../Main.md)
+[LINX Main Page](Main)

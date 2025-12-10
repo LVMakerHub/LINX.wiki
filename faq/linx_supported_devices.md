@@ -82,4 +82,4 @@ The Custom family id (0xFF) is reserved for users to create custom firmware that
 
 
 ## Related Links
-[LINX](../Main.md)
+[LINX](Main)

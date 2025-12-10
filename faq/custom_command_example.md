@@ -3,22 +3,22 @@ Custom Command Example
 
 This is an example on how to use a custom command to control an LCD display. The LCD display used is the [PmodCLP](http://www.digilentinc.com/Products/Detail.cfm?Prod=PMOD-CLP "http://www.digilentinc.com/Products/Detail.cfm?Prod=PMOD-CLP") by Digilent.
 
-![Custom Command Example Image 1](custom_command_example_Image%201.jpg)
+![Custom Command Example Image 1](faq/custom_command_example_Image1.jpg)
 
 ### Prerequisites
 
 * * *
 
-1.  [Getting Started with LINX](../tutorials/getting-started/main.md "learn:tutorials:libraries:linx:getting_started")
+1.  [Getting Started with LINX](tutorial-getting-started)
     
-2.  [How To Add A Custom Command](adding_custom_command.md)
+2.  [How To Add A Custom Command](adding_custom_command)
     
 
 ### Hardware
 
 * * *
 
-Any [LINX Device](linx_supported_devices.md). In this case, a chipKIT WF32 is used.
+Any [LINX Device](linx_supported_devices). In this case, a chipKIT WF32 is used.
 
 #### Software
 
@@ -215,18 +215,18 @@ LinxSerialConnection.AttachCustomCommand(0, clp);
 4.  There are only 16 spaces that can be filled on the LCD display, so the code only allows for a size less than or equal to 16.
     
 
-![Custom Command Example Image 2](custom_command_example_Image2.png)
+![Custom Command Example Image 2](faq/custom_command_example_Image2.png)
 
 True Case: 
 
-![Custom Command Example Image 3](custom_command_example_Image3.png)
+![Custom Command Example Image 3](faq/custom_command_example_Image3.png)
 
 False Case: 
 
-![Custom Command Example Image 4](custom_command_example_Image4.png)
+![Custom Command Example Image 4](faq/custom_command_example_Image4.png)
 
 
-![Custom Command Example Image 5](custom_command_example_Image5.jpg)
+![Custom Command Example Image 5](faq/custom_command_example_Image5.jpg)
 
 #### Summary
 
@@ -238,4 +238,4 @@ This tutorial provides an example for adding a custom command to a LINX device. 
 
 * * *
 
-[LINX Main Page](../Main.md)
+[LINX Main Page](Main)
