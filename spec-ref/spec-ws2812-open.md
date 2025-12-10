@@ -209,7 +209,7 @@ Initialize the WS2812 controller.
   |   ---   |  ---  | 
   |  0x81   |  Failed To Allocate Memory  |
 
-See [learn:libraries:linx:spec:return_status](learn:libraries:linx:spec:return_status) for universal return statuses.
+See [Return Status](spec-return-status) for universal return statuses.
 
 # Related Links
-[learn:libraries:linx:spec:linx](learn:libraries:linx:spec:linx)
+[LINX](spec-ref-main)

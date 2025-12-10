@@ -193,4 +193,4 @@ A LINX response packet is sent from the target to LabVIEW.  The LINX response pa
 Packet numbering is handled by the host, starting with 0 and increment with each new transaction.  Multiple byte transactions will use a single packet number to indicate their grouping.  When the target generates a response to a LINX packet the response packet number will match the corresponding command packet number.  This could eventually (but will not initially) be used for asynchronous communication.  The host will ensure that a response is received for every command packet.
 
 ##  Related Links 
-[LINX Spec](learn:libraries:linx:spec:linx)
+[LINX Spec](spec-ref-main)

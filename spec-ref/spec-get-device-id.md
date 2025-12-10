@@ -199,11 +199,11 @@ Get the LINX device ID.
 <tr><td><b>CHECKSUM</b></td><td colspan="64">Checksum.  Computed by adding all of the bytes in the packet in U8 form ignoring rollover.</td></tr>
 </tbody></table>
 
-_ See [learn:libraries:linx:devices](learn:libraries:linx:devices) for device familty and device ID codes._ 
+_ See [Devices](linx_supported_devices) for device familty and device ID codes._ 
 
 
 # Return Status
-No function specific statuses.  See [learn:libraries:linx:spec:return_status](learn:libraries:linx:spec:return_status) for universal return statuses.
+No function specific statuses.  See [Return Status](spec-return-status) for universal return statuses.
 
 # Related Links
-[learn:libraries:linx:spec:linx](learn:libraries:linx:spec:linx)
+[LINX](spec-ref-main)

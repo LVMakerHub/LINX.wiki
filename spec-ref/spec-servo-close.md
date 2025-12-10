@@ -188,7 +188,7 @@ Close (disconnect and deallocate) one or more servos.
 </tbody></table>
 
 # Return Status
-No function specific statuses.  See [learn:libraries:linx:spec:return_status](learn:libraries:linx:spec:return_status) for universal return statuses.
+No function specific statuses.  See [Return Status](spec-return-status) for universal return statuses.
 
 # Related Links
-[learn:libraries:linx:spec:linx](learn:libraries:linx:spec:linx)
+[LINX](spec-ref-main)

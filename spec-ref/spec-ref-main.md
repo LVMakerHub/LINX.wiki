@@ -12,19 +12,19 @@ LINX will provide a high level G API that allows users to communicate with LINX 
   * Firmware version checking 
 
 
-[learn:libraries:linx:spec:packet_overview](learn:libraries:linx:spec:packet_overview) 
+[Packet Overview](spec-packet-overview) 
 
-[learn:libraries:linx:spec:return_status](learn:libraries:linx:spec:return_status)
+[Return Status](fw-status)
 
 ##  Devices 
-[[[learn:libraries:linx:devices]([[learn:libraries:linx:devices) 
+[Supported Devices](linx_supported_devices) 
 
 
 ## Error Codes
-[learn:libraries:linx:spec:error_codes](learn:libraries:linx:spec:error_codes)
+[Error Codes](spec-error-codes)
 
 ##  Flash Memory Config Data 
-[[[learn:libraries:linx:flash_memory_config_data]([[learn:libraries:linx:flash_memory_config_data) 
+[Flash Memory Config Data](spec-flash-memory-config-data) 
 
 
 
@@ -33,106 +33,106 @@ LINX will provide a high level G API that allows users to communicate with LINX 
   |    Command    |   Function   |   Status   |
   |   ---   |  ---  |   ---   | 
   |     System Commands   (0x0000 - 0x003F)    |  |    |
-  |   0x0000   |  [learn:libraries:linx:spec:system_sync](learn:libraries:linx:spec:system_sync)  |   Required   | 
-  |   0x0001   |  [learn:libraries:linx:spec:system_flush](learn:libraries:linx:spec:system_flush) |   Recommended   |
-  |   0x0002   |  [learn:libraries:linx:spec:system_reset](learn:libraries:linx:spec:system_reset) |   Recommended   |
-  |   0x0003   |  [learn:libraries:linx:spec:get_device_id](learn:libraries:linx:spec:get_device_id) |   Required   | 
-  |   0x0004   |  [learn:libraries:linx:spec:get_firmware_version](learn:libraries:linx:spec:get_firmware_version) |   Required   |
-  |   0x0005   |  [learn:libraries:linx:spec:system_get_max_baud_rate](learn:libraries:linx:spec:system_get_max_baud_rate) |   Required (For Serial Interface)   |
-  |   0x0006   |  [learn:libraries:linx:spec:system_set_baud_rate](learn:libraries:linx:spec:system_set_baud_rate) |   Required (For Serial Interface)   |  
-  |   0x0007   |  [learn:libraries:linx:spec:system_get_max_packet_size](learn:libraries:linx:spec:system_get_max_packet_size) |   Optional   |
-  |   0x0008   |  [learn:libraries:linx:spec:get_dio_pins](learn:libraries:linx:spec:get_dio_pins) |  Recommended  |
-  |   0x0009   |  [learn:libraries:linx:spec:get_ai_pins](learn:libraries:linx:spec:get_ai_pins) |   Recommended  |
-  |   0x000A   |  [learn:libraries:linx:spec:get_ao_pins](learn:libraries:linx:spec:get_ao_pins) |   Recommended  |
-  |   0x000B   |  [learn:libraries:linx:spec:get_pwm_pins](learn:libraries:linx:spec:get_pwm_pins) |   Recommended  |
-  |   0x000C   |  [learn:libraries:linx:spec:get_qe_pins](learn:libraries:linx:spec:get_qe_pins) |   Recommended  |
-  |   0x000D   |  [learn:libraries:linx:spec:get_uart_channels](learn:libraries:linx:spec:get_uart_channels) |   Recommended  |
-  |   0x000E   |  [learn:libraries:linx:spec:get_i2c_channels](learn:libraries:linx:spec:get_i2c_channels) |   Recommended  |
-  |   0x000F   |  [learn:libraries:linx:spec:get_spi_channels](learn:libraries:linx:spec:get_spi_channels) |   Recommended  |
-  |   0x0010   |  [learn:libraries:linx:spec:get_can_pins](learn:libraries:linx:spec:get_can_pins) |   Recommended  |
-  |   0x0011   |  [learn:libraries:linx:spec:disconnect](learn:libraries:linx:spec:disconnect) |   Optional   |
-  |   0x0012   |  [learn:libraries:linx:spec:set_device_user_id](learn:libraries:linx:spec:set_device_user_id) |   Required   |
-  |   0x0013   |  [learn:libraries:linx:spec:get_device_user_id](learn:libraries:linx:spec:get_device_user_id) |   Required   |
-  |   0x0014   |  [learn:libraries:linx:spec:set_device_ethernet_ip](learn:libraries:linx:spec:set_device_ethernet_ip) |   Optional (Required For Ethernet Interface)   |
-  |   0x0015   |  [learn:libraries:linx:spec:get_device_ethernet_ip](learn:libraries:linx:spec:get_device_ethernet_ip) |   Optional (Required For Ethernet Interface)   |
-  |   0x0016   |  [learn:libraries:linx:spec:set_device_ethernet_port](learn:libraries:linx:spec:set_device_ethernet_port) |  Optional (Required For Ethernet Interface)   |
-  |   0x0017   |  [learn:libraries:linx:spec:get_device_ethernet_port](learn:libraries:linx:spec:get_device_ethernet_port) |  Optional (Required For Ethernet Interface)   |
-  |   0x0018   |  [learn:libraries:linx:spec:set_device_wifi_ip](learn:libraries:linx:spec:set_device_wifi_ip) |   Optional (Required For WIFI Interface)   |
-  |   0x0019   |  [learn:libraries:linx:spec:get_device_wifi_ip](learn:libraries:linx:spec:get_device_wifi_ip) |   Optional (Required For WIFI Interface)   |
-  |   0x001A   |  [learn:libraries:linx:spec:set_device_wifi_port](learn:libraries:linx:spec:set_device_wifi_port) |   Optional (Required For WIFI Interface)   |
-  |   0x001B   |  [learn:libraries:linx:spec:get_device_wifi_port](learn:libraries:linx:spec:get_device_wifi_port) |   Optional (Required For WIFI Interface)   |
-  |   0x001C   |  [learn:libraries:linx:spec:set_device_wifi_ssid](learn:libraries:linx:spec:set_device_wifi_ssid) |   Optional (Required For WIFI Interface)   |
-  |   0x001D   |  [learn:libraries:linx:spec:get_device_wifi_ssid](learn:libraries:linx:spec:get_device_wifi_ssid) |   Optional (Required For WIFI Interface)   |
-  |   0x001E   |  [learn:libraries:linx:spec:set_device_wifi_security_type](learn:libraries:linx:spec:set_device_wifi_security_type) |   Optional (Required For WIFI Interface)   |
-  |   0x001F   |  [learn:libraries:linx:spec:get_device_wifi_security_type](learn:libraries:linx:spec:get_device_wifi_security_type) |   Optional (Required For WIFI Interface)   |
-  |   0x0020   |  [learn:libraries:linx:spec:set_device_wifi_security_pw](learn:libraries:linx:spec:set_device_wifi_security_pw) |   Optional (Required For WIFI Interface)   |
-  |   0x0021   |  [learn:libraries:linx:spec:get_device_wifi_security_pw](learn:libraries:linx:spec:get_device_wifi_security_pw) |   Optional (Required For WIFI Interface)   |
-  |   0x0022   |  [learn:libraries:linx:spec:set_device_linx_max_baud](learn:libraries:linx:spec:set_device_linx_max_baud) |   Optional   |
-  |   0x0023   |  [learn:libraries:linx:spec:get_device_linx_max_baud](learn:libraries:linx:spec:get_device_linx_max_baud) |   Optional   |
-  |   0x0024   |  [learn:libraries:linx:spec:get_device_name](learn:libraries:linx:spec:get_device_name) |   Required  |
-  |   0x0025   |  [learn:libraries:linx:spec:get_device_servo_chans](learn:libraries:linx:spec:get_device_servo_chans) |   Required  |
+  |   0x0000   |  [System Sync](spec-system-sync)  |   Required   | 
+  |   0x0001   |  [System Flush](spec-system-flush) |   Recommended   |
+  |   0x0002   |  [System Reset](spec-system-reset) |   Recommended   |
+  |   0x0003   |  [Get Device ID](spec-get-device-id) |   Required   | 
+  |   0x0004   |  [Get Firmware Version](spec-get-firmware-version) |   Required   |
+  |   0x0005   |  [System Get Max Baud Rate](spec-system-get-max-baud-rate) |   Required (For Serial Interface)   |
+  |   0x0006   |  [System Set Baud Rate](spec-system-set-baud-rate) |   Required (For Serial Interface)   |  
+  |   0x0007   |  [System Get Max Packet Size](spec-system-get-max-packet-size) |   Optional   |
+  |   0x0008   |  [Get DIO Pins](spec-get-dio-pins) |  Recommended  |
+  |   0x0009   |  [Get AI Pins](spec-get-ai-pins) |   Recommended  |
+  |   0x000A   |  [Get AO Pins](spec-get-ao-pins) |   Recommended  |
+  |   0x000B   |  [Get PWM Pins](spec-get-pwm-pins) |   Recommended  |
+  |   0x000C   |  [Get QE Pins](spec-get-qe-pins) |   Recommended  |
+  |   0x000D   |  [Get UART Channels](spec-get-uart-channels) |   Recommended  |
+  |   0x000E   |  [Get I2C Channels](spec-get-i2c-channels) |   Recommended  |
+  |   0x000F   |  [Get SPI Channels](spec-get-spi-channels) |   Recommended  |
+  |   0x0010   |  [Get CAN Pins](spec-get-can-pins) |   Recommended  |
+  |   0x0011   |  [Disconnect](spec-disconnect) |   Optional   |
+  |   0x0012   |  [Set Device User ID](spec-set-device-user-id) |   Required   |
+  |   0x0013   |  [Get Device User ID](spec-get-device-user-id) |   Required   |
+  |   0x0014   |  [Set Device Ethernet IP](spec-set-device-ethernet-ip) |   Optional (Required For Ethernet Interface)   |
+  |   0x0015   |  [Get Device Ethernet IP](spec-get-device-ethernet-ip) |   Optional (Required For Ethernet Interface)   |
+  |   0x0016   |  [Set Device Ethernet Port](spec-set-device-ethernet-port) |  Optional (Required For Ethernet Interface)   |
+  |   0x0017   |  [Get Device Ethernet Port](spec-get-device-ethernet-port) |  Optional (Required For Ethernet Interface)   |
+  |   0x0018   |  [Set Device WIFI IP](spec-set-device-wifi-ip) |   Optional (Required For WIFI Interface)   |
+  |   0x0019   |  [Get Device WIFI IP](spec-get-device-wifi-ip) |   Optional (Required For WIFI Interface)   |
+  |   0x001A   |  [Set Device WIFI Port](spec-set-device-wifi-port) |   Optional (Required For WIFI Interface)   |
+  |   0x001B   |  [Get Device WIFI Port](spec-get-device-wifi-port) |   Optional (Required For WIFI Interface)   |
+  |   0x001C   |  [Set Device WIFI SSID](spec-set-device-wifi-ssid) |   Optional (Required For WIFI Interface)   |
+  |   0x001D   |  [Get Device WIFI SSID](spec-get-device-wifi-ssid) |   Optional (Required For WIFI Interface)   |
+  |   0x001E   |  [Set Device WIFI Security Type](spec-set-device-wifi-security-type) |   Optional (Required For WIFI Interface)   |
+  |   0x001F   |  [Get Device WIFI Security Type](spec-get-device-wifi-security-type) |   Optional (Required For WIFI Interface)   |
+  |   0x0020   |  [Set Device WIFI Security PW](spec-set-device-wifi-security-pw) |   Optional (Required For WIFI Interface)   |
+  |   0x0021   |  [Get Device WIFI Security PW](spec-get-device-wifi-security-pw) |   Optional (Required For WIFI Interface)   |
+  |   0x0022   |  [Set Device LINX Max Baud](spec-set-device-linx-max-baud) |   Optional   |
+  |   0x0023   |  [Get Device LINX Max Baud](spec-get-device-linx-max-baud) |   Optional   |
+  |   0x0024   |  [Get Device Name](spec-get-device-name) |   Required  |
+  |   0x0025   |  [Get Device Servo Chans](spec-get-device-servo-chans) |   Required  |
   |  0x0025 - 0x003F   | Reserved |    |
   |  Digital I/O   (0x0040 - 0x005F)  |  |    |
-  |   0x0040   | [learn:libraries:linx:spec:digital_set_pin_mode](learn:libraries:linx:spec:digital_set_pin_mode)  |   Optional   |
-  |   0x0041   | [learn:libraries:linx:spec:digital_write](learn:libraries:linx:spec:digital_write) |   Recommended   | 
-  |   0x0042   | [learn:libraries:linx:spec:digital_read](learn:libraries:linx:spec:digital_read) |   Recommended   | 
-  |   0x0043   | [learn:libraries:linx:spec:digital_write_square_wave](learn:libraries:linx:spec:digital_write_square_wave) |   Recommended   | 
-  |   0x0044   | [learn:libraries:linx:spec:digital_read_pulse_width](learn:libraries:linx:spec:digital_read_pulse_width) |   Recommended   | 
+  |   0x0040   | [Digital Set Pin Mode](spec-digital-set-pin-mode)  |   Optional   |
+  |   0x0041   | [Digital Write](spec-digital-write) |   Recommended   | 
+  |   0x0042   | [Digital Read](spec-digital-read) |   Recommended   | 
+  |   0x0043   | [Digital Write Square Wave](spec-digital-write-square-wave) |   Recommended   | 
+  |   0x0044   | [Digital Read Pulse Width](spec-digital-read-pulse-width) |   Recommended   | 
   |   0x0045 - 0x005F  | Reserved |    |
   |  Analog I/O   (0x0060- 0x007F)  |  |    |
-  |   0x0060  | [learn:libraries:linx:spec:analog_set_ref](learn:libraries:linx:spec:analog_set_ref) |   Optional   | 
-  |   0x0061  | [learn:libraries:linx:spec:analog_get_ref](learn:libraries:linx:spec:analog_get_ref) |   Optional   | 
-  |   0x0062  | [learn:libraries:linx:spec:analog_set_resolution](learn:libraries:linx:spec:analog_set_resolution) |   Optional   | 
-  |   0x0063  | [learn:libraries:linx:spec:analog_get_resolution](learn:libraries:linx:spec:analog_get_resolution) |   Optional   | 
-  |   0x0064  | [learn:libraries:linx:spec:analog_read](learn:libraries:linx:spec:analog_read) |   Recommended   | 
-  |   0x0065  | [learn:libraries:linx:spec:analog_write](learn:libraries:linx:spec:analog_write) |   Optional   | 
+  |   0x0060  | [Analog Set Ref](spec-analog-set-ref) |   Optional   | 
+  |   0x0061  | [Analog Get Ref](spec-analog-get-ref) |   Optional   | 
+  |   0x0062  | [Analog Set Resolution](spec-analog-set-resolution) |   Optional   | 
+  |   0x0063  | [Analog Get Resolution](spec-analog-get-resolution) |   Optional   | 
+  |   0x0064  | [Analog Read](spec-analog-read) |   Recommended   | 
+  |   0x0065  | [Analog Write](spec-analog-write) |   Optional   | 
   |   0x0066- 0x007F  | Reserved |    |
   |  PWM   (0x0080 - 0x009F)  |  |    |
-  |   0x0080  | [learn:libraries:linx:spec:pwm_open](learn:libraries:linx:spec:pwm_open) |   Optional   |
-  |   0x0081  | [learn:libraries:linx:spec:pwm_set_mode](learn:libraries:linx:spec:pwm_set_mode) |   Optional   |
-  |   0x0082  | [learn:libraries:linx:spec:pwm_set_frequency](learn:libraries:linx:spec:pwm_set_frequency) |   Recommended   | 
-  |   0x0083  | [learn:libraries:linx:spec:pwm_set_duty_cylce](learn:libraries:linx:spec:pwm_set_duty_cylce) |   Recommended   | 
-  |   0x0084  | [learn:libraries:linx:spec:pwm_close](learn:libraries:linx:spec:pwm_close) |   Optional   |
+  |   0x0080  | [PWM Open](spec-pwm-open) |   Optional   |
+  |   0x0081  | [PWM Set Mode](spec-pwm-set-mode) |   Optional   |
+  |   0x0082  | [PWM Set Frequency](spec-pwm-set-frequency) |   Recommended   | 
+  |   0x0083  | [PWM Set Duty Cylce](spec-pwm-set-duty-cylce) |   Recommended   | 
+  |   0x0084  | [PWM Close](spec-pwm-close) |   Optional   |
   |   0x0085- 0x009F  | Reserved |     |
   |  Quadrature Encoder   (0x00A0- 0x00BF)  |  |    |
   |  0x00A0- 0x00BF  | Reserved |     |
   |  UART   (0x00C0- 0x00DF)  |  |    |
-  |   0x00C0  | [learn:libraries:linx:spec:uart_open](learn:libraries:linx:spec:uart_open) |   Recommended   |
-  |   0x00C1  | [learn:libraries:linx:spec:uart_set_baud_rate](learn:libraries:linx:spec:uart_set_baud_rate) |   Recommended   |
-  |   0x00C2  | [learn:libraries:linx:spec:uart_bytes_available](learn:libraries:linx:spec:uart_bytes_available) |   Recommended   |
-  |   0x00C3  | [learn:libraries:linx:spec:uart_read](learn:libraries:linx:spec:uart_read) |   Recommended   |
-  |   0x00C4  | [learn:libraries:linx:spec:uart_write](learn:libraries:linx:spec:uart_write) |   Recommended   |
-  |   0x00C5   | [learn:libraries:linx:spec:uart_close](learn:libraries:linx:spec:uart_close) |  Recommended   |
+  |   0x00C0  | [UART Open](spec-uart-open) |   Recommended   |
+  |   0x00C1  | [UART Set Baud Rate](spec-uart-set-baud-rate) |   Recommended   |
+  |   0x00C2  | [UART Bytes Available](spec-uart-bytes-available) |   Recommended   |
+  |   0x00C3  | [UART Read](spec-uart-read) |   Recommended   |
+  |   0x00C4  | [UART Write](spec-uart-write) |   Recommended   |
+  |   0x00C5   | [UART Close](spec-uart-close) |  Recommended   |
   |  0x00C6- 0x0DF  | Reserved |     |
   |  I2C   (0x00E0 - 0x00FF)  |  |    |
-  |   0x00E0   | [learn:libraries:linx:spec:i2c_open_master](learn:libraries:linx:spec:i2c_open_master) |   Recommended   |
-  |   0x00E1   | [learn:libraries:linx:spec:i2c_set_clock](learn:libraries:linx:spec:i2c_set_clock) |   Optional   | 
-  |   0x00E2   | [learn:libraries:linx:spec:i2c_write](learn:libraries:linx:spec:i2c_write) |   Recommended   |
-  |   0x00E3   | [learn:libraries:linx:spec:i2c_read](learn:libraries:linx:spec:i2c_read) |   Recommended   |
-  |   0x00E4   | [learn:libraries:linx:spec:i2c_close](learn:libraries:linx:spec:i2c_close) |   Recommended   |
+  |   0x00E0   | [I2C Open Master](spec-i2c-open-master) |   Recommended   |
+  |   0x00E1   | [I2C Set Clock](spec-i2c-set-clock) |   Optional   | 
+  |   0x00E2   | [I2C Write](spec-i2c-write) |   Recommended   |
+  |   0x00E3   | [I2C Read](spec-i2c-read) |   Recommended   |
+  |   0x00E4   | [I2C Close](spec-i2c-close) |   Recommended   |
   |  0x00E5 - 0x00FF  | Reserved |     |
   |  SPI   (0x0100- 0x011F)  |  |    |
-  |   0x0100  | [learn:libraries:linx:spec:spi_open](learn:libraries:linx:spec:spi_open) |   Recommended   |
-  |   0x0101  | [learn:libraries:linx:spec:spi_set_bit_order](learn:libraries:linx:spec:spi_set_bit_order) |   Recommended   |
-  |   0x0102  | [learn:libraries:linx:spec:spi_set_clock_rate](learn:libraries:linx:spec:spi_set_clock_rate) |   Recommended   |
-  |   0x0103  | [learn:libraries:linx:spec:spi_set_mode](learn:libraries:linx:spec:spi_set_mode) |   Recommended   |
-  |   0x0104  | [learn:libraries:linx:spec:spi_set_frame_size](learn:libraries:linx:spec:spi_set_frame_size) |   Legacy   |
-  |   0x0105  | [learn:libraries:linx:spec:spi_set_cs_logic_level](learn:libraries:linx:spec:spi_set_cs_logic_level) |   Legacy   |
-  |   0x0106  | [learn:libraries:linx:spec:spi_set_cs_pin](learn:libraries:linx:spec:spi_set_cs_pin) |   Legacy   |
-  |   0x0107  | [learn:libraries:linx:spec:spi_write_read](learn:libraries:linx:spec:spi_write_read) |   Recommended   |
+  |   0x0100  | [SPI Open](spec-spi-open) |   Recommended   |
+  |   0x0101  | [SPI Set Bit Order](spec-spi-set-bit-order) |   Recommended   |
+  |   0x0102  | [SPI Set Clock Rate](spec-spi-set-clock-rate) |   Recommended   |
+  |   0x0103  | [SPI Set Mode](spec-spi-set-mode) |   Recommended   |
+  |   0x0104  | [SPI Set Frame Size](spec-spi-set-frame-size) |   Legacy   |
+  |   0x0105  | [SPI Set CS Logic Level](spec-spi-set-cs-logic-level) |   Legacy   |
+  |   0x0106  | [SPI Set CS Pin](spec-spi-set-cs-pin) |   Legacy   |
+  |   0x0107  | [SPI Write Read](spec-spi-write-read) |   Recommended   |
   |   0x0108 - 0x011F   | Reserved |     |
   |  CAN   (0x0120 - 0x013F )  |  |    |
   |  0x0120- 0x013F   | Reserved |   Optional   |
   |  Servo (0x0140 - 0x015F)  |  |    |
-  |   0x0140  | [learn:libraries:linx:spec:servo_init](learn:libraries:linx:spec:servo_init) |   Recommended   |
-  |   0x0141  | [learn:libraries:linx:spec:servo_set_pulse_width](learn:libraries:linx:spec:servo_set_pulse_width) |   Recommended   |
-  |   0x0142  | [learn:libraries:linx:spec:servo_close](learn:libraries:linx:spec:servo_close) |   Recommended   |
+  |   0x0140  | [Servo Init](spec-servo-init) |   Recommended   |
+  |   0x0141  | [Servo Set Pulse Width](spec-servo-set-pulse-width) |   Recommended   |
+  |   0x0142  | [Servo Close](spec-servo-close) |   Recommended   |
   |  WS2812(0x0160 - 0x0167)  |  |    |
-  |   0x0160  | [learn:libraries:linx:spec:ws2812_open](learn:libraries:linx:spec:ws2812_open) |   Optional   |
-  |   0x0161  | [learn:libraries:linx:spec:ws2812_write_one_pixel](learn:libraries:linx:spec:ws2812_write_one_pixel) |   Optional   |
-  |   0x0162  | [learn:libraries:linx:spec:ws2812_write_n_pixels](learn:libraries:linx:spec:ws2812_write_n_pixels) |   Optional   |
-  |   0x0163  | [learn:libraries:linx:spec:ws2812_refresh](learn:libraries:linx:spec:ws2812_refresh) |   Optional   |
-  |   0x0164  | [learn:libraries:linx:spec:ws2812_close](learn:libraries:linx:spec:ws2812_close) |   Optional   |
+  |   0x0160  | [WS2812 Open](spec-ws2812-open) |   Optional   |
+  |   0x0161  | [WS2812 Write One Pixel](spec-ws2812-write-one-pixel) |   Optional   |
+  |   0x0162  | [WS2812 Write N Pixels](spec-ws2812-write-n-pixels) |   Optional   |
+  |   0x0163  | [WS2812 Refresh](spec-ws2812-refresh) |   Optional   |
+  |   0x0164  | [WS2812 Close](spec-ws2812-close) |   Optional   |
   |  Reserved   (0x0140- 0xFBFF)  |  |    |
   |  320 - 64511  | Reserved |  N/A  |
   |  User Commands   (0xFC00- 0xFFFF)  |  |    |

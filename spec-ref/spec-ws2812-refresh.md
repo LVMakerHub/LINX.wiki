@@ -168,7 +168,7 @@ Refresh all WS2812 pixels.
 </tbody></table>
 
 # Return Status
-See [learn:libraries:linx:spec:return_status](learn:libraries:linx:spec:return_status) for universal return statuses.
+See [Return Status](spec-return-status) for universal return statuses.
 
 # Related Links
-[learn:libraries:linx:spec:linx](learn:libraries:linx:spec:linx)
+[LINX](spec-ref-main)

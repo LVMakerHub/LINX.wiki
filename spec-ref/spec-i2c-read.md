@@ -256,9 +256,9 @@ Read one or more bytes from the I2C bus.
   |   0x80   |  Timeout occurred while waiting for I2C data.  |
   |  0x81   |  EOF Config Not Supported <THIS STATUS DNE IN LINX 1.0, WILL BE ADDED IN 1.1>  |
 
-See [learn:libraries:linx:spec:return_status](learn:libraries:linx:spec:return_status) for universal return statuses.
+See [Return Status](spec-return-status) for universal return statuses.
 
-See [learn:libraries:linx:spec:return_status](learn:libraries:linx:spec:return_status) for universal return statuses.
+See [Return Status](spec-return-status) for universal return statuses.
 
 # Related Links
-[learn:libraries:linx:spec:linx](learn:libraries:linx:spec:linx)
+[LINX](spec-ref-main)

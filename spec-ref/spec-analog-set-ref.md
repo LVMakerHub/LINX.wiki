@@ -227,7 +227,7 @@ Set the device's analog input reference voltage.
 # Return Status
   |  0x81   |  Mode Not Supported (Internal / External)  |
   |  0x82   |  Value Not Supported (Internal / External)  |
-See [learn:libraries:linx:spec:return_status](learn:libraries:linx:spec:return_status) for universal return statuses.
+See [Return Status](spec-return-status) for universal return statuses.
 
 # Related Links
-[learn:libraries:linx:spec:linx](learn:libraries:linx:spec:linx)
+[LINX](spec-ref-main)
