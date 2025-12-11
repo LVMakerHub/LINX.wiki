@@ -12,5 +12,5 @@ An **unsigned char** numeric value that defines the length of a null terminated 
 
 ##  Related Links 
 
-  * [learn:libraries:linx:supported_devices](learn:libraries:linx:supported_devices)
+  * [Supported Devices](linx_supported_devices)
   * [Firmware Reference](firmware_start)

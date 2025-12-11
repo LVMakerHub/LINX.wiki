@@ -54,5 +54,5 @@ The following status values have different meanings depending on the peripheral 
 ##  Related Links 
 
   * [Firmware Reference](firmware_start)
-  * [learn:libraries:linx:spec:linx](learn:libraries:linx:spec:linx)
-  * [learn:libraries:linx:spec:packet_overview](learn:libraries:linx:spec:packet_overview)
+  * [LINX Protocol Specification](spec-ref-main)
+  * [Packet Overview](spec-packet-overview)

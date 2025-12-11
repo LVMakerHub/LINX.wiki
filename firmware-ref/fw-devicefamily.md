@@ -18,6 +18,6 @@ An **unsigned char** numeric value that defines the device family (ex. Arduino, 
 
 ##  Related Links 
 
-  * [deviceid](fw-deviceid)
-  * [learn:libraries:linx:supported_devices](learn:libraries:linx:supported_devices)
+  * [Device IDs](fw-deviceid)
+  * [Supported Devices](linx_supported_devices)
   * [Firmware Reference](firmware_start)

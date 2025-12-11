@@ -81,5 +81,5 @@ The LINX firmware provides a hardware abstraction layer for common peripherals a
  
 ## Related Links
 
-[learn:libraries:linx:reference:labview:start](learn:libraries:linx:reference:labview:start)
+* [LabVIEW Reference](vi_start)
 
