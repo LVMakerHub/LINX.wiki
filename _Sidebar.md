@@ -2,6 +2,8 @@
 
 [Getting Started](getting-started)
 
+[Tutorials](tutorials-overview)
+
 [FAQ](linx_faq)
 
 [Pinouts](pinout_start)
