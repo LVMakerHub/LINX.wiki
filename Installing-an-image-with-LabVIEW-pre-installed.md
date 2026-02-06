@@ -18,7 +18,7 @@ First you need to download an appropriate image for your target board, using one
 |Raspberry Pi |Raspbian Lite (bullseye) |2022-09-22 | 2023 (23.1) | [Link](https://www.labviewmakerhub.com/images/lvrt23-schroot-2022-09-22-raspios-bullseye-armhf-lite.img.zip)
 |Raspberry Pi |Raspbian Lite (bookworm) |2024-03-15 | 2024 (24.1) | [Link](https://www.labviewmakerhub.com/images/lvrt24-schroot-2024-03-15-raspios-bookworm-armhf-lite.img.zip)
 |Raspberry Pi |Raspbian Lite (trixie) |2025-12-04 | 2025 (25.1) | [Link](https://www.labviewmakerhub.com/images/lvrt25-schroot-2025-12-04-raspios-trixie-armhf-lite.img.zip)
-
+|Raspberry Pi |Raspbian Lite (trixie) |2025-12-04 | 2026 (26.1) | [Link](https://feeds.labviewmakerhub.com/images/lvrt26-schroot-2025-12-04-raspios-trixie-arm64-lite.img.zip)
 
 ## Install to target
 Follow the usual instructions for installing an image to your target board.
