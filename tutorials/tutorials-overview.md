@@ -5,4 +5,5 @@ This is the landing spot for the LINX tutorials.
 - [Deploying a LINX Startup Executable](tutorial-startup-exe)
 - [Hosting a LabVIEW Web Service on LINX](tutorial-web-services)
 - [LabVIEW Donut Counter on LINX](tutorial-donut-counter)
+- [Using USB Serial Ports on Raspberry Pi with LabVIEW + VISA](tutorial-usb-serial-visa)
 
